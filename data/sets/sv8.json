@@ -1,0 +1,5291 @@
+{
+  "set": {
+    "id": "sv8",
+    "name": "Surging Sparks",
+    "series": "Scarlet & Violet",
+    "ptcgo_code": "SSP",
+    "release_date": "2024/11/08",
+    "total": 252,
+    "source": "pokemon-tcg-data"
+  },
+  "cards": [
+    {
+      "id": "sv8-1",
+      "name": "Exeggcute",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "1",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/1_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/1.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-1.png"
+    },
+    {
+      "id": "sv8-10",
+      "name": "Dhelmise",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "10",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/10_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/10.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-10.png"
+    },
+    {
+      "id": "sv8-100",
+      "name": "Annihilape",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "100",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/100_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/100.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-100.png"
+    },
+    {
+      "id": "sv8-101",
+      "name": "Paldean Tauros",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "101",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/101_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/101.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-101.png"
+    },
+    {
+      "id": "sv8-102",
+      "name": "Phanpy",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "102",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/102_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/102.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-102.png"
+    },
+    {
+      "id": "sv8-103",
+      "name": "Donphan",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "103",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "150",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/103_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/103.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-103.png"
+    },
+    {
+      "id": "sv8-104",
+      "name": "Trapinch",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "104",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/104_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/104.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-104.png"
+    },
+    {
+      "id": "sv8-105",
+      "name": "Vibrava",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "105",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/105_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/105.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-105.png"
+    },
+    {
+      "id": "sv8-106",
+      "name": "Flygon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "106",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/106_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/106.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-106.png"
+    },
+    {
+      "id": "sv8-107",
+      "name": "Gastrodon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "107",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/107_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/107.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-107.png"
+    },
+    {
+      "id": "sv8-108",
+      "name": "Drilbur",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "108",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/108_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/108.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-108.png"
+    },
+    {
+      "id": "sv8-109",
+      "name": "Excadrill",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "109",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/109_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/109.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-109.png"
+    },
+    {
+      "id": "sv8-11",
+      "name": "Zarude",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "11",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/11_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/11.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-11.png"
+    },
+    {
+      "id": "sv8-110",
+      "name": "Landorus",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "110",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/110_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/110.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-110.png"
+    },
+    {
+      "id": "sv8-111",
+      "name": "Passimian",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "111",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/111_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/111.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-111.png"
+    },
+    {
+      "id": "sv8-112",
+      "name": "Clobbopus",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "112",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/112_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/112.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-112.png"
+    },
+    {
+      "id": "sv8-113",
+      "name": "Grapploct",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "113",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/113_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/113.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-113.png"
+    },
+    {
+      "id": "sv8-114",
+      "name": "Glimmet",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "114",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/114_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/114.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-114.png"
+    },
+    {
+      "id": "sv8-115",
+      "name": "Glimmora",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "115",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/115_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/115.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-115.png"
+    },
+    {
+      "id": "sv8-116",
+      "name": "Koraidon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "116",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Ancient"
+      ],
+      "hp": "130",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/116_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/116.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-116.png"
+    },
+    {
+      "id": "sv8-117",
+      "name": "Deino",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "117",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/117_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/117.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-117.png"
+    },
+    {
+      "id": "sv8-118",
+      "name": "Zweilous",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "118",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/118_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/118.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-118.png"
+    },
+    {
+      "id": "sv8-119",
+      "name": "Hydreigon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "119",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "hp": "330",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/119_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/119.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-119.png"
+    },
+    {
+      "id": "sv8-12",
+      "name": "Capsakid",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "12",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/12_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/12.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-12.png"
+    },
+    {
+      "id": "sv8-120",
+      "name": "Shroodle",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "120",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/120_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/120.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-120.png"
+    },
+    {
+      "id": "sv8-121",
+      "name": "Grafaiai",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "121",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/121_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/121.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-121.png"
+    },
+    {
+      "id": "sv8-122",
+      "name": "Alolan Diglett",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "122",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/122_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/122.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-122.png"
+    },
+    {
+      "id": "sv8-123",
+      "name": "Alolan Dugtrio",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "123",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/123_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/123.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-123.png"
+    },
+    {
+      "id": "sv8-124",
+      "name": "Skarmory",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "124",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/124_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/124.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-124.png"
+    },
+    {
+      "id": "sv8-125",
+      "name": "Registeel",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "125",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/125_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/125.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-125.png"
+    },
+    {
+      "id": "sv8-126",
+      "name": "Bronzor",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "126",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/126_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/126.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-126.png"
+    },
+    {
+      "id": "sv8-127",
+      "name": "Bronzong",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "127",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/127_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/127.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-127.png"
+    },
+    {
+      "id": "sv8-128",
+      "name": "Klefki",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "128",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/128_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/128.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-128.png"
+    },
+    {
+      "id": "sv8-129",
+      "name": "Duraludon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "129",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/129_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/129.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-129.png"
+    },
+    {
+      "id": "sv8-13",
+      "name": "Rellor",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "13",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/13_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/13.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-13.png"
+    },
+    {
+      "id": "sv8-130",
+      "name": "Archaludon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "130",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "300",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/130_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/130.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-130.png"
+    },
+    {
+      "id": "sv8-131",
+      "name": "Gholdengo",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "131",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/131_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/131.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-131.png"
+    },
+    {
+      "id": "sv8-132",
+      "name": "Iron Crown",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "132",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Future"
+      ],
+      "hp": "130",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/132_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/132.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-132.png"
+    },
+    {
+      "id": "sv8-133",
+      "name": "Alolan Exeggutor ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "133",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "300",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/133_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/133.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-133.png"
+    },
+    {
+      "id": "sv8-134",
+      "name": "Altaria",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "134",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/134_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/134.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-134.png"
+    },
+    {
+      "id": "sv8-135",
+      "name": "Dialga",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "135",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/135_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/135.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-135.png"
+    },
+    {
+      "id": "sv8-136",
+      "name": "Palkia",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "136",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/136_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/136.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-136.png"
+    },
+    {
+      "id": "sv8-137",
+      "name": "Turtonator",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "137",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/137_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/137.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-137.png"
+    },
+    {
+      "id": "sv8-138",
+      "name": "Applin",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "138",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/138_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/138.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-138.png"
+    },
+    {
+      "id": "sv8-139",
+      "name": "Flapple",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "139",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/139_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/139.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-139.png"
+    },
+    {
+      "id": "sv8-14",
+      "name": "Rabsca",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "14",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/14_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/14.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-14.png"
+    },
+    {
+      "id": "sv8-140",
+      "name": "Appletun",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "140",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/140_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/140.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-140.png"
+    },
+    {
+      "id": "sv8-141",
+      "name": "Eternatus",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "141",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "150",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/141_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/141.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-141.png"
+    },
+    {
+      "id": "sv8-142",
+      "name": "Tatsugiri ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "142",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "160",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/142_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/142.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-142.png"
+    },
+    {
+      "id": "sv8-143",
+      "name": "Eevee",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "143",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/143_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/143.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-143.png"
+    },
+    {
+      "id": "sv8-144",
+      "name": "Snorlax",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "144",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "150",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/144_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/144.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-144.png"
+    },
+    {
+      "id": "sv8-145",
+      "name": "Slakoth",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "145",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/145_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/145.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-145.png"
+    },
+    {
+      "id": "sv8-146",
+      "name": "Vigoroth",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "146",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/146_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/146.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-146.png"
+    },
+    {
+      "id": "sv8-147",
+      "name": "Slaking ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "147",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "340",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/147_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/147.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-147.png"
+    },
+    {
+      "id": "sv8-148",
+      "name": "Swablu",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "148",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/148_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/148.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-148.png"
+    },
+    {
+      "id": "sv8-149",
+      "name": "Zangoose",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "149",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/149_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/149.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-149.png"
+    },
+    {
+      "id": "sv8-15",
+      "name": "Wo-Chien",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "15",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/15_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/15.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-15.png"
+    },
+    {
+      "id": "sv8-150",
+      "name": "Kecleon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "150",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/150_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/150.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-150.png"
+    },
+    {
+      "id": "sv8-151",
+      "name": "Bouffalant",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "151",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/151_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/151.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-151.png"
+    },
+    {
+      "id": "sv8-152",
+      "name": "Rufflet",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "152",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/152_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/152.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-152.png"
+    },
+    {
+      "id": "sv8-153",
+      "name": "Braviary",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "153",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/153_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/153.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-153.png"
+    },
+    {
+      "id": "sv8-154",
+      "name": "Helioptile",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "154",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/154_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/154.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-154.png"
+    },
+    {
+      "id": "sv8-155",
+      "name": "Heliolisk",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "155",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/155_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/155.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-155.png"
+    },
+    {
+      "id": "sv8-156",
+      "name": "Oranguru",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "156",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/156_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/156.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-156.png"
+    },
+    {
+      "id": "sv8-157",
+      "name": "Tandemaus",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "157",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/157_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/157.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-157.png"
+    },
+    {
+      "id": "sv8-158",
+      "name": "Maushold",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "158",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/158_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/158.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-158.png"
+    },
+    {
+      "id": "sv8-159",
+      "name": "Cyclizar ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "159",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/159_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/159.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-159.png"
+    },
+    {
+      "id": "sv8-16",
+      "name": "Vulpix",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "16",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/16_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/16.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-16.png"
+    },
+    {
+      "id": "sv8-160",
+      "name": "Flamigo ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "160",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/160_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/160.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-160.png"
+    },
+    {
+      "id": "sv8-161",
+      "name": "Terapagos",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "161",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/161_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/161.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-161.png"
+    },
+    {
+      "id": "sv8-162",
+      "name": "Amulet of Hope",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "162",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/162_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/162.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-162.png"
+    },
+    {
+      "id": "sv8-163",
+      "name": "Babiri Berry",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "163",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/163_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/163.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-163.png"
+    },
+    {
+      "id": "sv8-164",
+      "name": "Brilliant Blender",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "164",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/164_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/164.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-164.png"
+    },
+    {
+      "id": "sv8-165",
+      "name": "Call Bell",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "165",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/165_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/165.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-165.png"
+    },
+    {
+      "id": "sv8-166",
+      "name": "Chill Teaser Toy",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "166",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/166_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/166.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-166.png"
+    },
+    {
+      "id": "sv8-167",
+      "name": "Clemont's Quick Wit",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "167",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/167_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/167.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-167.png"
+    },
+    {
+      "id": "sv8-168",
+      "name": "Colbur Berry",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "168",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/168_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/168.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-168.png"
+    },
+    {
+      "id": "sv8-169",
+      "name": "Counter Gain",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "169",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/169_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/169.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-169.png"
+    },
+    {
+      "id": "sv8-17",
+      "name": "Ninetales",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "17",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/17_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/17.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-17.png"
+    },
+    {
+      "id": "sv8-170",
+      "name": "Cyrano",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "170",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/170_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/170.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-170.png"
+    },
+    {
+      "id": "sv8-171",
+      "name": "Deduction Kit",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "171",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/171_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/171.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-171.png"
+    },
+    {
+      "id": "sv8-172",
+      "name": "Dragon Elixir",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "172",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/172_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/172.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-172.png"
+    },
+    {
+      "id": "sv8-173",
+      "name": "Drasna",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "173",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/173_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/173.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-173.png"
+    },
+    {
+      "id": "sv8-174",
+      "name": "Drayton",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "174",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/174_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/174.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-174.png"
+    },
+    {
+      "id": "sv8-175",
+      "name": "Dusk Ball",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "175",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/175_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/175.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-175.png"
+    },
+    {
+      "id": "sv8-176",
+      "name": "Energy Search Pro",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "176",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/176_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/176.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-176.png"
+    },
+    {
+      "id": "sv8-177",
+      "name": "Gravity Mountain",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "177",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/177_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/177.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-177.png"
+    },
+    {
+      "id": "sv8-178",
+      "name": "Jasmine's Gaze",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "178",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/178_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/178.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-178.png"
+    },
+    {
+      "id": "sv8-179",
+      "name": "Lisia's Appeal",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "179",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/179_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/179.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-179.png"
+    },
+    {
+      "id": "sv8-18",
+      "name": "Paldean Tauros",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "18",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/18_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/18.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-18.png"
+    },
+    {
+      "id": "sv8-180",
+      "name": "Lively Stadium",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "180",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/180_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/180.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-180.png"
+    },
+    {
+      "id": "sv8-181",
+      "name": "Meddling Memo",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "181",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/181_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/181.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-181.png"
+    },
+    {
+      "id": "sv8-182",
+      "name": "Megaton Blower",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "182",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/182_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/182.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-182.png"
+    },
+    {
+      "id": "sv8-183",
+      "name": "Miracle Headset",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "183",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/183_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/183.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-183.png"
+    },
+    {
+      "id": "sv8-184",
+      "name": "Passho Berry",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "184",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/184_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/184.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-184.png"
+    },
+    {
+      "id": "sv8-185",
+      "name": "Precious Trolley",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "185",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/185_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/185.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-185.png"
+    },
+    {
+      "id": "sv8-186",
+      "name": "Scramble Switch",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "186",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/186_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/186.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-186.png"
+    },
+    {
+      "id": "sv8-187",
+      "name": "Surfer",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "187",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/187_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/187.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-187.png"
+    },
+    {
+      "id": "sv8-188",
+      "name": "Technical Machine: Fluorite",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "188",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/188_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/188.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-188.png"
+    },
+    {
+      "id": "sv8-189",
+      "name": "Tera Orb",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "189",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/189_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/189.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-189.png"
+    },
+    {
+      "id": "sv8-19",
+      "name": "Ho-Oh",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "19",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/19_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/19.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-19.png"
+    },
+    {
+      "id": "sv8-190",
+      "name": "Tyme",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "190",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/190_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/190.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-190.png"
+    },
+    {
+      "id": "sv8-191",
+      "name": "Enriching Energy",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "191",
+      "rarity": "ACE SPEC Rare",
+      "supertype": "Energy",
+      "subtypes": [
+        "Special",
+        "ACE SPEC"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/191_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/191.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-191.png"
+    },
+    {
+      "id": "sv8-192",
+      "name": "Exeggcute",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "192",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/192_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/192.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-192.png"
+    },
+    {
+      "id": "sv8-193",
+      "name": "Vivillon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "193",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "120",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/193_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/193.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-193.png"
+    },
+    {
+      "id": "sv8-194",
+      "name": "Shiinotic",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "194",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/194_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/194.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-194.png"
+    },
+    {
+      "id": "sv8-195",
+      "name": "Castform Sunny Form",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "195",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/195_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/195.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-195.png"
+    },
+    {
+      "id": "sv8-196",
+      "name": "Larvesta",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "196",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/196_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/196.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-196.png"
+    },
+    {
+      "id": "sv8-197",
+      "name": "Ceruledge",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "197",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/197_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/197.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-197.png"
+    },
+    {
+      "id": "sv8-198",
+      "name": "Feebas",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "198",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/198_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/198.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-198.png"
+    },
+    {
+      "id": "sv8-199",
+      "name": "Spheal",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "199",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/199_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/199.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-199.png"
+    },
+    {
+      "id": "sv8-2",
+      "name": "Exeggcute",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "2",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/2_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/2.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-2.png"
+    },
+    {
+      "id": "sv8-20",
+      "name": "Castform Sunny Form",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "20",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/20_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/20.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-20.png"
+    },
+    {
+      "id": "sv8-200",
+      "name": "Bruxish",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "200",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/200_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/200.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-200.png"
+    },
+    {
+      "id": "sv8-201",
+      "name": "Cetitan",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "201",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "180",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/201_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/201.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-201.png"
+    },
+    {
+      "id": "sv8-202",
+      "name": "Stunfisk",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "202",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/202_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/202.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-202.png"
+    },
+    {
+      "id": "sv8-203",
+      "name": "Latios",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "203",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/203_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/203.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-203.png"
+    },
+    {
+      "id": "sv8-204",
+      "name": "Mesprit",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "204",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/204_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/204.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-204.png"
+    },
+    {
+      "id": "sv8-205",
+      "name": "Phanpy",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "205",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/205_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/205.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-205.png"
+    },
+    {
+      "id": "sv8-206",
+      "name": "Vibrava",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "206",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/206_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/206.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-206.png"
+    },
+    {
+      "id": "sv8-207",
+      "name": "Clobbopus",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "207",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/207_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/207.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-207.png"
+    },
+    {
+      "id": "sv8-208",
+      "name": "Alolan Dugtrio",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "208",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/208_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/208.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-208.png"
+    },
+    {
+      "id": "sv8-209",
+      "name": "Skarmory",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "209",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/209_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/209.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-209.png"
+    },
+    {
+      "id": "sv8-21",
+      "name": "Victini",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "21",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/21_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/21.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-21.png"
+    },
+    {
+      "id": "sv8-210",
+      "name": "Flapple",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "210",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/210_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/210.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-210.png"
+    },
+    {
+      "id": "sv8-211",
+      "name": "Appletun",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "211",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/211_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/211.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-211.png"
+    },
+    {
+      "id": "sv8-212",
+      "name": "Slakoth",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "212",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/212_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/212.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-212.png"
+    },
+    {
+      "id": "sv8-213",
+      "name": "Kecleon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "213",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/213_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/213.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-213.png"
+    },
+    {
+      "id": "sv8-214",
+      "name": "Braviary",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "214",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/214_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/214.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-214.png"
+    },
+    {
+      "id": "sv8-215",
+      "name": "Durant ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "215",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "190",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/215_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/215.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-215.png"
+    },
+    {
+      "id": "sv8-216",
+      "name": "Scovillain ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "216",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "260",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/216_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/216.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-216.png"
+    },
+    {
+      "id": "sv8-217",
+      "name": "Milotic ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "217",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/217_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/217.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-217.png"
+    },
+    {
+      "id": "sv8-218",
+      "name": "Black Kyurem ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "218",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/218_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/218.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-218.png"
+    },
+    {
+      "id": "sv8-219",
+      "name": "Pikachu ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "219",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/219_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/219.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-219.png"
+    },
+    {
+      "id": "sv8-22",
+      "name": "Pansear",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "22",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/22_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/22.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-22.png"
+    },
+    {
+      "id": "sv8-220",
+      "name": "Latias ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "220",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/220_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/220.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-220.png"
+    },
+    {
+      "id": "sv8-221",
+      "name": "Palossand ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "221",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/221_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/221.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-221.png"
+    },
+    {
+      "id": "sv8-222",
+      "name": "Flygon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "222",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/222_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/222.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-222.png"
+    },
+    {
+      "id": "sv8-223",
+      "name": "Hydreigon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "223",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "hp": "330",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/223_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/223.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-223.png"
+    },
+    {
+      "id": "sv8-224",
+      "name": "Archaludon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "224",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "300",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/224_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/224.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-224.png"
+    },
+    {
+      "id": "sv8-225",
+      "name": "Alolan Exeggutor ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "225",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "300",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/225_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/225.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-225.png"
+    },
+    {
+      "id": "sv8-226",
+      "name": "Tatsugiri ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "226",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "160",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/226_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/226.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-226.png"
+    },
+    {
+      "id": "sv8-227",
+      "name": "Slaking ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "227",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "340",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/227_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/227.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-227.png"
+    },
+    {
+      "id": "sv8-228",
+      "name": "Cyclizar ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "228",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/228_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/228.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-228.png"
+    },
+    {
+      "id": "sv8-229",
+      "name": "Clemont's Quick Wit",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "229",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/229_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/229.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-229.png"
+    },
+    {
+      "id": "sv8-23",
+      "name": "Simisear",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "23",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/23_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/23.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-23.png"
+    },
+    {
+      "id": "sv8-230",
+      "name": "Cyrano",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "230",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/230_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/230.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-230.png"
+    },
+    {
+      "id": "sv8-231",
+      "name": "Drasna",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "231",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/231_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/231.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-231.png"
+    },
+    {
+      "id": "sv8-232",
+      "name": "Drayton",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "232",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/232_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/232.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-232.png"
+    },
+    {
+      "id": "sv8-233",
+      "name": "Jasmine's Gaze",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "233",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/233_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/233.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-233.png"
+    },
+    {
+      "id": "sv8-234",
+      "name": "Lisia's Appeal",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "234",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/234_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/234.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-234.png"
+    },
+    {
+      "id": "sv8-235",
+      "name": "Surfer",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "235",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/235_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/235.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-235.png"
+    },
+    {
+      "id": "sv8-236",
+      "name": "Durant ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "236",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "190",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/236_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/236.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-236.png"
+    },
+    {
+      "id": "sv8-237",
+      "name": "Milotic ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "237",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/237_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/237.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-237.png"
+    },
+    {
+      "id": "sv8-238",
+      "name": "Pikachu ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "238",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/238_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/238.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-238.png"
+    },
+    {
+      "id": "sv8-239",
+      "name": "Latias ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "239",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/239_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/239.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-239.png"
+    },
+    {
+      "id": "sv8-24",
+      "name": "Larvesta",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "24",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/24_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/24.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-24.png"
+    },
+    {
+      "id": "sv8-240",
+      "name": "Hydreigon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "240",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "hp": "330",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/240_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/240.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-240.png"
+    },
+    {
+      "id": "sv8-241",
+      "name": "Archaludon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "241",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "300",
+      "types": [
+        "Metal"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/241_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/241.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-241.png"
+    },
+    {
+      "id": "sv8-242",
+      "name": "Alolan Exeggutor ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "242",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "300",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/242_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/242.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-242.png"
+    },
+    {
+      "id": "sv8-243",
+      "name": "Clemont's Quick Wit",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "243",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/243_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/243.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-243.png"
+    },
+    {
+      "id": "sv8-244",
+      "name": "Drayton",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "244",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/244_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/244.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-244.png"
+    },
+    {
+      "id": "sv8-245",
+      "name": "Jasmine's Gaze",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "245",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/245_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/245.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-245.png"
+    },
+    {
+      "id": "sv8-246",
+      "name": "Lisia's Appeal",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "246",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/246_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/246.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-246.png"
+    },
+    {
+      "id": "sv8-247",
+      "name": "Pikachu ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "247",
+      "rarity": "Hyper Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/247_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/247.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-247.png"
+    },
+    {
+      "id": "sv8-248",
+      "name": "Alolan Exeggutor ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "248",
+      "rarity": "Hyper Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "300",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/248_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/248.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-248.png"
+    },
+    {
+      "id": "sv8-249",
+      "name": "Counter Gain",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "249",
+      "rarity": "Hyper Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/249_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/249.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-249.png"
+    },
+    {
+      "id": "sv8-25",
+      "name": "Volcarona",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "25",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/25_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/25.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-25.png"
+    },
+    {
+      "id": "sv8-250",
+      "name": "Gravity Mountain",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "250",
+      "rarity": "Hyper Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/250_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/250.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-250.png"
+    },
+    {
+      "id": "sv8-251",
+      "name": "Night Stretcher",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "251",
+      "rarity": "Hyper Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/251_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/251.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-251.png"
+    },
+    {
+      "id": "sv8-252",
+      "name": "Jet Energy",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "252",
+      "rarity": "Hyper Rare",
+      "supertype": "Energy",
+      "subtypes": [
+        "Special"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/252_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/252.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-252.png"
+    },
+    {
+      "id": "sv8-26",
+      "name": "Oricorio",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "26",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/26_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/26.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-26.png"
+    },
+    {
+      "id": "sv8-27",
+      "name": "Sizzlipede",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "27",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/27_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/27.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-27.png"
+    },
+    {
+      "id": "sv8-28",
+      "name": "Centiskorch",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "28",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/28_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/28.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-28.png"
+    },
+    {
+      "id": "sv8-29",
+      "name": "Fuecoco",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "29",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/29_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/29.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-29.png"
+    },
+    {
+      "id": "sv8-3",
+      "name": "Exeggutor",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "3",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/3_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/3.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-3.png"
+    },
+    {
+      "id": "sv8-30",
+      "name": "Crocalor",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "30",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/30_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/30.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-30.png"
+    },
+    {
+      "id": "sv8-31",
+      "name": "Skeledirge",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "31",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "180",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/31_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/31.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-31.png"
+    },
+    {
+      "id": "sv8-32",
+      "name": "Charcadet",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "32",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/32_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/32.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-32.png"
+    },
+    {
+      "id": "sv8-33",
+      "name": "Charcadet",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "33",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/33_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/33.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-33.png"
+    },
+    {
+      "id": "sv8-34",
+      "name": "Armarouge",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "34",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/34_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/34.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-34.png"
+    },
+    {
+      "id": "sv8-35",
+      "name": "Ceruledge",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "35",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/35_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/35.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-35.png"
+    },
+    {
+      "id": "sv8-36",
+      "name": "Ceruledge ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "36",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/36_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/36.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-36.png"
+    },
+    {
+      "id": "sv8-37",
+      "name": "Scovillain ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "37",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "260",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/37_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/37.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-37.png"
+    },
+    {
+      "id": "sv8-38",
+      "name": "Gouging Fire",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "38",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Ancient"
+      ],
+      "hp": "130",
+      "types": [
+        "Fire"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/38_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/38.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-38.png"
+    },
+    {
+      "id": "sv8-39",
+      "name": "Paldean Tauros",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "39",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/39_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/39.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-39.png"
+    },
+    {
+      "id": "sv8-4",
+      "name": "Durant ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "4",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "190",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/4_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/4.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-4.png"
+    },
+    {
+      "id": "sv8-40",
+      "name": "Mantine",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "40",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/40_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/40.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-40.png"
+    },
+    {
+      "id": "sv8-41",
+      "name": "Feebas",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "41",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/41_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/41.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-41.png"
+    },
+    {
+      "id": "sv8-42",
+      "name": "Milotic ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "42",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/42_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/42.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-42.png"
+    },
+    {
+      "id": "sv8-43",
+      "name": "Spheal",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "43",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/43_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/43.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-43.png"
+    },
+    {
+      "id": "sv8-44",
+      "name": "Sealeo",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "44",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/44_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/44.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-44.png"
+    },
+    {
+      "id": "sv8-45",
+      "name": "Walrein",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "45",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "170",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/45_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/45.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-45.png"
+    },
+    {
+      "id": "sv8-46",
+      "name": "Shellos",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "46",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/46_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/46.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-46.png"
+    },
+    {
+      "id": "sv8-47",
+      "name": "Cryogonal",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "47",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/47_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/47.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-47.png"
+    },
+    {
+      "id": "sv8-48",
+      "name": "Black Kyurem ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "48",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/48_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/48.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-48.png"
+    },
+    {
+      "id": "sv8-49",
+      "name": "Bruxish",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "49",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/49_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/49.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-49.png"
+    },
+    {
+      "id": "sv8-5",
+      "name": "Scatterbug",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "5",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/5_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/5.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-5.png"
+    },
+    {
+      "id": "sv8-50",
+      "name": "Quaxly",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "50",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/50_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/50.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-50.png"
+    },
+    {
+      "id": "sv8-51",
+      "name": "Quaxwell",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "51",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/51_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/51.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-51.png"
+    },
+    {
+      "id": "sv8-52",
+      "name": "Quaquaval",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "52",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "170",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/52_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/52.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-52.png"
+    },
+    {
+      "id": "sv8-53",
+      "name": "Cetoddle",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "53",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/53_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/53.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-53.png"
+    },
+    {
+      "id": "sv8-54",
+      "name": "Cetitan",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "54",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "180",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/54_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/54.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-54.png"
+    },
+    {
+      "id": "sv8-55",
+      "name": "Iron Bundle",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "55",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Future"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/55_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/55.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-55.png"
+    },
+    {
+      "id": "sv8-56",
+      "name": "Chien-Pao",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "56",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Water"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/56_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/56.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-56.png"
+    },
+    {
+      "id": "sv8-57",
+      "name": "Pikachu ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "57",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/57_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/57.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-57.png"
+    },
+    {
+      "id": "sv8-58",
+      "name": "Magnemite",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "58",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/58_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/58.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-58.png"
+    },
+    {
+      "id": "sv8-59",
+      "name": "Magneton",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "59",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/59_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/59.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-59.png"
+    },
+    {
+      "id": "sv8-6",
+      "name": "Spewpa",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "6",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "80",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/6_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/6.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-6.png"
+    },
+    {
+      "id": "sv8-60",
+      "name": "Magnezone",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "60",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "170",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/60_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/60.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-60.png"
+    },
+    {
+      "id": "sv8-61",
+      "name": "Rotom",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "61",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/61_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/61.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-61.png"
+    },
+    {
+      "id": "sv8-62",
+      "name": "Blitzle",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "62",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/62_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/62.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-62.png"
+    },
+    {
+      "id": "sv8-63",
+      "name": "Zebstrika",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "63",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/63_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/63.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-63.png"
+    },
+    {
+      "id": "sv8-64",
+      "name": "Stunfisk",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "64",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/64_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/64.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-64.png"
+    },
+    {
+      "id": "sv8-65",
+      "name": "Tapu Koko",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "65",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/65_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/65.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-65.png"
+    },
+    {
+      "id": "sv8-66",
+      "name": "Wattrel",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "66",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/66_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/66.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-66.png"
+    },
+    {
+      "id": "sv8-67",
+      "name": "Kilowattrel",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "67",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/67_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/67.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-67.png"
+    },
+    {
+      "id": "sv8-68",
+      "name": "Kilowattrel ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "68",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "260",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/68_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/68.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-68.png"
+    },
+    {
+      "id": "sv8-69",
+      "name": "Miraidon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "69",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Future"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/69_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/69.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-69.png"
+    },
+    {
+      "id": "sv8-7",
+      "name": "Vivillon",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "7",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "120",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/7_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/7.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-7.png"
+    },
+    {
+      "id": "sv8-70",
+      "name": "Togepi",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "70",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/70_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/70.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-70.png"
+    },
+    {
+      "id": "sv8-71",
+      "name": "Togetic",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "71",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/71_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/71.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-71.png"
+    },
+    {
+      "id": "sv8-72",
+      "name": "Togekiss",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "72",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/72_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/72.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-72.png"
+    },
+    {
+      "id": "sv8-73",
+      "name": "Marill",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "73",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/73_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/73.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-73.png"
+    },
+    {
+      "id": "sv8-74",
+      "name": "Azumarill",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "74",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/74_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/74.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-74.png"
+    },
+    {
+      "id": "sv8-75",
+      "name": "Smoochum",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "75",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/75_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/75.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-75.png"
+    },
+    {
+      "id": "sv8-76",
+      "name": "Latias ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "76",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/76_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/76.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-76.png"
+    },
+    {
+      "id": "sv8-77",
+      "name": "Latios",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "77",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/77_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/77.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-77.png"
+    },
+    {
+      "id": "sv8-78",
+      "name": "Uxie",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "78",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/78_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/78.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-78.png"
+    },
+    {
+      "id": "sv8-79",
+      "name": "Mesprit",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "79",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/79_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/79.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-79.png"
+    },
+    {
+      "id": "sv8-8",
+      "name": "Morelull",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "8",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/8_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/8.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-8.png"
+    },
+    {
+      "id": "sv8-80",
+      "name": "Azelf",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "80",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/80_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/80.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-80.png"
+    },
+    {
+      "id": "sv8-81",
+      "name": "Sigilyph",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "81",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/81_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/81.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-81.png"
+    },
+    {
+      "id": "sv8-82",
+      "name": "Yamask",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "82",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/82_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/82.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-82.png"
+    },
+    {
+      "id": "sv8-83",
+      "name": "Cofagrigus",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "83",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/83_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/83.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-83.png"
+    },
+    {
+      "id": "sv8-84",
+      "name": "Espurr",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "84",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/84_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/84.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-84.png"
+    },
+    {
+      "id": "sv8-85",
+      "name": "Meowstic",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "85",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/85_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/85.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-85.png"
+    },
+    {
+      "id": "sv8-86",
+      "name": "Sylveon ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "86",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/86_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/86.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-86.png"
+    },
+    {
+      "id": "sv8-87",
+      "name": "Dedenne",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "87",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/87_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/87.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-87.png"
+    },
+    {
+      "id": "sv8-88",
+      "name": "Xerneas",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "88",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/88_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/88.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-88.png"
+    },
+    {
+      "id": "sv8-89",
+      "name": "Oricorio",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "89",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/89_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/89.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-89.png"
+    },
+    {
+      "id": "sv8-9",
+      "name": "Shiinotic",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "9",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Grass"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/9_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/9.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-9.png"
+    },
+    {
+      "id": "sv8-90",
+      "name": "Sandygast",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "90",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/90_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/90.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-90.png"
+    },
+    {
+      "id": "sv8-91",
+      "name": "Palossand ex",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "91",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "Tera",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/91_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/91.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-91.png"
+    },
+    {
+      "id": "sv8-92",
+      "name": "Tapu Lele",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "92",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/92_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/92.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-92.png"
+    },
+    {
+      "id": "sv8-93",
+      "name": "Indeedee",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "93",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/93_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/93.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-93.png"
+    },
+    {
+      "id": "sv8-94",
+      "name": "Flittle",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "94",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/94_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/94.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-94.png"
+    },
+    {
+      "id": "sv8-95",
+      "name": "Espathra",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "95",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/95_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/95.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-95.png"
+    },
+    {
+      "id": "sv8-96",
+      "name": "Flutter Mane",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "96",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Ancient"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/96_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/96.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-96.png"
+    },
+    {
+      "id": "sv8-97",
+      "name": "Gimmighoul",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "97",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/97_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/97.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-97.png"
+    },
+    {
+      "id": "sv8-98",
+      "name": "Mankey",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "98",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/98_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/98.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-98.png"
+    },
+    {
+      "id": "sv8-99",
+      "name": "Primeape",
+      "set_id": "sv8",
+      "set_name": "Surging Sparks",
+      "number": "99",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "",
+      "image_url": "https://images.pokemontcg.io/sv8/99_hires.png",
+      "fallback_image_url": "https://images.pokemontcg.io/sv8/99.png",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/sv8/sv8-99.png"
+    }
+  ]
+}

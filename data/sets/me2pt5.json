@@ -1,0 +1,6214 @@
+{
+  "set": {
+    "id": "me2pt5",
+    "name": "Ascended Heroes",
+    "series": "Mega Evolution",
+    "ptcgo_code": "ASC",
+    "release_date": "2026/01/30",
+    "total": 295,
+    "source": "pokemon-tcg-data"
+  },
+  "cards": [
+    {
+      "id": "me2pt5-1",
+      "name": "Erika's Oddish",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "1",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Yoriyuki Ikegami",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-1/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-1/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-1.png"
+    },
+    {
+      "id": "me2pt5-10",
+      "name": "Mega Meganium ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "10",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "360",
+      "types": [
+        "Grass"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-10/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-10/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-10.png"
+    },
+    {
+      "id": "me2pt5-100",
+      "name": "Team Rocket's Diglett",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "100",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Yuriko Akase",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-100/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-100/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-100.png"
+    },
+    {
+      "id": "me2pt5-101",
+      "name": "Team Rocket's Dugtrio",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "101",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "KEIICHIRO ITO",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-101/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-101/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-101.png"
+    },
+    {
+      "id": "me2pt5-102",
+      "name": "Hitmontop",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "102",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Kouki Saitou",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-102/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-102/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-102.png"
+    },
+    {
+      "id": "me2pt5-103",
+      "name": "Meditite",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "103",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Lee HyunJung",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-103/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-103/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-103.png"
+    },
+    {
+      "id": "me2pt5-104",
+      "name": "Medicham",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "104",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "GIDORA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-104/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-104/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-104.png"
+    },
+    {
+      "id": "me2pt5-105",
+      "name": "Lunatone",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "105",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Whisker",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-105/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-105/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-105.png"
+    },
+    {
+      "id": "me2pt5-106",
+      "name": "Solrock",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "106",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Whisker",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-106/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-106/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-106.png"
+    },
+    {
+      "id": "me2pt5-107",
+      "name": "Regirock ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "107",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Nisota Niso",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-107/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-107/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-107.png"
+    },
+    {
+      "id": "me2pt5-108",
+      "name": "Groudon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "108",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "140",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Kazumasa Yasukuni",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-108/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-108/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-108.png"
+    },
+    {
+      "id": "me2pt5-109",
+      "name": "Cynthia's Gible",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "109",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Tomomi Ozaki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-109/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-109/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-109.png"
+    },
+    {
+      "id": "me2pt5-11",
+      "name": "Wurmple",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "11",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "artist": "USGMEN",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-11/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-11/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-11.png"
+    },
+    {
+      "id": "me2pt5-110",
+      "name": "Cynthia's Gabite",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "110",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Taira Akitsu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-110/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-110/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-110.png"
+    },
+    {
+      "id": "me2pt5-111",
+      "name": "Cynthia's Garchomp ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "111",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "330",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-111/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-111/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-111.png"
+    },
+    {
+      "id": "me2pt5-112",
+      "name": "Riolu",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "112",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "hncl",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-112/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-112/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-112.png"
+    },
+    {
+      "id": "me2pt5-113",
+      "name": "Mega Lucario ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "113",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "340",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-113/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-113/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-113.png"
+    },
+    {
+      "id": "me2pt5-114",
+      "name": "Stunfisk ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "114",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-114/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-114/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-114.png"
+    },
+    {
+      "id": "me2pt5-115",
+      "name": "Pancham",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "115",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Minato",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-115/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-115/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-115.png"
+    },
+    {
+      "id": "me2pt5-116",
+      "name": "Mega Hawlucha ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "116",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "250",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-116/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-116/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-116.png"
+    },
+    {
+      "id": "me2pt5-117",
+      "name": "Carbink",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "117",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Eri Kamei",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-117/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-117/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-117.png"
+    },
+    {
+      "id": "me2pt5-118",
+      "name": "Rolycoly",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "118",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Kurata So",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-118/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-118/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-118.png"
+    },
+    {
+      "id": "me2pt5-119",
+      "name": "Carkol",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "119",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Apios",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-119/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-119/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-119.png"
+    },
+    {
+      "id": "me2pt5-12",
+      "name": "Silcoon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "12",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Eri Yamaki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-12/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-12/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-12.png"
+    },
+    {
+      "id": "me2pt5-120",
+      "name": "Coalossal",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "120",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "180",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Nisota Niso",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-120/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-120/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-120.png"
+    },
+    {
+      "id": "me2pt5-121",
+      "name": "Koraidon ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "121",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-121/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-121/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-121.png"
+    },
+    {
+      "id": "me2pt5-122",
+      "name": "Okidogi",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "122",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "140",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Mitsuhiro Arita",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-122/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-122/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-122.png"
+    },
+    {
+      "id": "me2pt5-123",
+      "name": "Gastly",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "123",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Saboteri",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-123/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-123/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-123.png"
+    },
+    {
+      "id": "me2pt5-124",
+      "name": "Haunter",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "124",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Rianti Hidayat",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-124/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-124/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-124.png"
+    },
+    {
+      "id": "me2pt5-125",
+      "name": "Mega Gengar ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "125",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "350",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-125/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-125/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-125.png"
+    },
+    {
+      "id": "me2pt5-126",
+      "name": "Team Rocket's Murkrow",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "126",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Mugi Hamada",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-126/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-126/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-126.png"
+    },
+    {
+      "id": "me2pt5-127",
+      "name": "Team Rocket's Honchkrow",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "127",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "hncl",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-127/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-127/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-127.png"
+    },
+    {
+      "id": "me2pt5-128",
+      "name": "Poochyena",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "128",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Miki Tanaka",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-128/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-128/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-128.png"
+    },
+    {
+      "id": "me2pt5-129",
+      "name": "Mightyena",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "129",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "akagi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-129/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-129/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-129.png"
+    },
+    {
+      "id": "me2pt5-13",
+      "name": "Beautifly",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "13",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Narumi Sato",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-13/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-13/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-13.png"
+    },
+    {
+      "id": "me2pt5-130",
+      "name": "Galarian Zigzagoon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "130",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "osare",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-130/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-130/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-130.png"
+    },
+    {
+      "id": "me2pt5-131",
+      "name": "Galarian Linoone",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "131",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Tomowaka",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-131/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-131/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-131.png"
+    },
+    {
+      "id": "me2pt5-132",
+      "name": "Galarian Obstagoon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "132",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "170",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Dsuke",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-132/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-132/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-132.png"
+    },
+    {
+      "id": "me2pt5-133",
+      "name": "Cynthia's Spiritomb",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "133",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "satoma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-133/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-133/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-133.png"
+    },
+    {
+      "id": "me2pt5-134",
+      "name": "Scraggy",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "134",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Shimaris Yukichi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-134/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-134/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-134.png"
+    },
+    {
+      "id": "me2pt5-135",
+      "name": "Mega Scrafty ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "135",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "330",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-135/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-135/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-135.png"
+    },
+    {
+      "id": "me2pt5-136",
+      "name": "N's Zorua",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "136",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Jiro Sasumo",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-136/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-136/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-136.png"
+    },
+    {
+      "id": "me2pt5-137",
+      "name": "N's Zoroark ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "137",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "takuyoa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-137/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-137/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-137.png"
+    },
+    {
+      "id": "me2pt5-138",
+      "name": "Vullaby",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "138",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Nisota Niso",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-138/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-138/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-138.png"
+    },
+    {
+      "id": "me2pt5-139",
+      "name": "Mandibuzz ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "139",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "260",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Ultimateinudog",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-139/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-139/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-139.png"
+    },
+    {
+      "id": "me2pt5-14",
+      "name": "Cascoon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "14",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Dsuke",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-14/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-14/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-14.png"
+    },
+    {
+      "id": "me2pt5-140",
+      "name": "Pangoro",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "140",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "takashi shiraishi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-140/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-140/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-140.png"
+    },
+    {
+      "id": "me2pt5-141",
+      "name": "Hoopa",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "141",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Anesaki Dynamic",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-141/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-141/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-141.png"
+    },
+    {
+      "id": "me2pt5-142",
+      "name": "Fezandipiti ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "142",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "takuyoa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-142/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-142/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-142.png"
+    },
+    {
+      "id": "me2pt5-143",
+      "name": "Pecharunt",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "143",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "IKEDA Saki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-143/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-143/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-143.png"
+    },
+    {
+      "id": "me2pt5-144",
+      "name": "Mawile",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "144",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Metal"
+      ],
+      "artist": "CHORISO",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-144/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-144/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-144.png"
+    },
+    {
+      "id": "me2pt5-145",
+      "name": "Registeel ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "145",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Metal"
+      ],
+      "artist": "toriyufu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-145/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-145/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-145.png"
+    },
+    {
+      "id": "me2pt5-146",
+      "name": "Pawniard",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "146",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Metal"
+      ],
+      "artist": "Yuya Oka",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-146/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-146/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-146.png"
+    },
+    {
+      "id": "me2pt5-147",
+      "name": "Bisharp",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "147",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Metal"
+      ],
+      "artist": "Scav",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-147/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-147/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-147.png"
+    },
+    {
+      "id": "me2pt5-148",
+      "name": "Kingambit",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "148",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "170",
+      "types": [
+        "Metal"
+      ],
+      "artist": "Teeziro",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-148/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-148/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-148.png"
+    },
+    {
+      "id": "me2pt5-149",
+      "name": "Togedemaru ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "149",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "190",
+      "types": [
+        "Metal"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-149/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-149/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-149.png"
+    },
+    {
+      "id": "me2pt5-15",
+      "name": "Dustox",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "15",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Grass"
+      ],
+      "artist": "kamonabe",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-15/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-15/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-15.png"
+    },
+    {
+      "id": "me2pt5-150",
+      "name": "Dratini",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "150",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "HYOGONOSUKE",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-150/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-150/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-150.png"
+    },
+    {
+      "id": "me2pt5-151",
+      "name": "Dragonair",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "151",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "Gemi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-151/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-151/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-151.png"
+    },
+    {
+      "id": "me2pt5-152",
+      "name": "Mega Dragonite ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "152",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "370",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-152/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-152/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-152.png"
+    },
+    {
+      "id": "me2pt5-153",
+      "name": "Rayquaza",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "153",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "nagimiso",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-153/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-153/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-153.png"
+    },
+    {
+      "id": "me2pt5-154",
+      "name": "N's Reshiram",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "154",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "rika",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-154/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-154/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-154.png"
+    },
+    {
+      "id": "me2pt5-155",
+      "name": "N's Zekrom",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "155",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "AKIRA EGAWA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-155/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-155/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-155.png"
+    },
+    {
+      "id": "me2pt5-156",
+      "name": "Noibat",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "156",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "Eri Kamei",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-156/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-156/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-156.png"
+    },
+    {
+      "id": "me2pt5-157",
+      "name": "Noivern",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "157",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "Natsumi Miyanose",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-157/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-157/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-157.png"
+    },
+    {
+      "id": "me2pt5-158",
+      "name": "Dreepy",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "158",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "Scav",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-158/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-158/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-158.png"
+    },
+    {
+      "id": "me2pt5-159",
+      "name": "Drakloak",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "159",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "cochi8i",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-159/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-159/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-159.png"
+    },
+    {
+      "id": "me2pt5-16",
+      "name": "Budew",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "16",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Yoriyuki Ikegami",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-16/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-16/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-16.png"
+    },
+    {
+      "id": "me2pt5-160",
+      "name": "Dragapult ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "160",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "hp": "320",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-160/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-160/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-160.png"
+    },
+    {
+      "id": "me2pt5-161",
+      "name": "Team Rocket's Meowth",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "161",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Megumi Mizutani",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-161/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-161/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-161.png"
+    },
+    {
+      "id": "me2pt5-162",
+      "name": "Team Rocket's Kangaskhan ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "162",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-162/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-162/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-162.png"
+    },
+    {
+      "id": "me2pt5-163",
+      "name": "Larry's Dunsparce",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "163",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "0313",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-163/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-163/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-163.png"
+    },
+    {
+      "id": "me2pt5-164",
+      "name": "Larry's Dudunsparce ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "164",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-164/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-164/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-164.png"
+    },
+    {
+      "id": "me2pt5-165",
+      "name": "Skitty",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "165",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Yoko Hishida",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-165/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-165/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-165.png"
+    },
+    {
+      "id": "me2pt5-166",
+      "name": "Delcatty",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "166",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "buchi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-166/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-166/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-166.png"
+    },
+    {
+      "id": "me2pt5-167",
+      "name": "Zangoose ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "167",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-167/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-167/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-167.png"
+    },
+    {
+      "id": "me2pt5-168",
+      "name": "Larry's Starly",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "168",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Natsumi Miyanose",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-168/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-168/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-168.png"
+    },
+    {
+      "id": "me2pt5-169",
+      "name": "Larry's Staravia",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "169",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Fujimoto Gold",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-169/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-169/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-169.png"
+    },
+    {
+      "id": "me2pt5-17",
+      "name": "Grubbin",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "17",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Jerky",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-17/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-17/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-17.png"
+    },
+    {
+      "id": "me2pt5-170",
+      "name": "Larry's Staraptor",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "170",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Po-Suzuki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-170/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-170/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-170.png"
+    },
+    {
+      "id": "me2pt5-171",
+      "name": "Fan Rotom",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "171",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Toshinao Aoki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-171/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-171/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-171.png"
+    },
+    {
+      "id": "me2pt5-172",
+      "name": "Mega Audino ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "172",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-172/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-172/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-172.png"
+    },
+    {
+      "id": "me2pt5-173",
+      "name": "Larry's Rufflet",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "173",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "cochi8i",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-173/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-173/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-173.png"
+    },
+    {
+      "id": "me2pt5-174",
+      "name": "Larry's Braviary",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "174",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Ryuta Fuse",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-174/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-174/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-174.png"
+    },
+    {
+      "id": "me2pt5-175",
+      "name": "Larry's Komala",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "175",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "ryoma uratsuka",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-175/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-175/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-175.png"
+    },
+    {
+      "id": "me2pt5-176",
+      "name": "Drampa",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "176",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Scav",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-176/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-176/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-176.png"
+    },
+    {
+      "id": "me2pt5-177",
+      "name": "Hop's Cramorant",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "177",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Saboteri",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-177/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-177/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-177.png"
+    },
+    {
+      "id": "me2pt5-178",
+      "name": "Terapagos",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "178",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "GIDORA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-178/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-178/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-178.png"
+    },
+    {
+      "id": "me2pt5-179",
+      "name": "Terapagos ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "179",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-179/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-179/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-179.png"
+    },
+    {
+      "id": "me2pt5-18",
+      "name": "Team Rocket's Tarountula",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "18",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Saboteri",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-18/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-18/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-18.png"
+    },
+    {
+      "id": "me2pt5-180",
+      "name": "Acerola's Mischief",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "180",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Yuu Nishida",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-180/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-180/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-180.png"
+    },
+    {
+      "id": "me2pt5-181",
+      "name": "Air Balloon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "181",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Studio Bora Inc.",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-181/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-181/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-181.png"
+    },
+    {
+      "id": "me2pt5-182",
+      "name": "Anthea & Concordia",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "182",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Sanosuke Sakuma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-182/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-182/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-182.png"
+    },
+    {
+      "id": "me2pt5-183",
+      "name": "Boss's Orders",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "183",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "akagi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-183/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-183/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-183.png"
+    },
+    {
+      "id": "me2pt5-184",
+      "name": "Buddy-Buddy Poffin",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "184",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "AYUMI ODASHIMA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-184/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-184/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-184.png"
+    },
+    {
+      "id": "me2pt5-185",
+      "name": "Canari",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "185",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Naoki Saito",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-185/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-185/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-185.png"
+    },
+    {
+      "id": "me2pt5-186",
+      "name": "Counter Gain",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "186",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-186/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-186/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-186.png"
+    },
+    {
+      "id": "me2pt5-187",
+      "name": "Fighting Gong",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "187",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-187/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-187/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-187.png"
+    },
+    {
+      "id": "me2pt5-188",
+      "name": "Forest of Vitality",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "188",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "AYUMI ODASHIMA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-188/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-188/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-188.png"
+    },
+    {
+      "id": "me2pt5-189",
+      "name": "Glass Trumpet",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "189",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-189/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-189/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-189.png"
+    },
+    {
+      "id": "me2pt5-19",
+      "name": "Team Rocket's Spidops",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "19",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Taiga Kasai",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-19/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-19/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-19.png"
+    },
+    {
+      "id": "me2pt5-190",
+      "name": "Iris's Fighting Spirit",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "190",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "yuu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-190/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-190/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-190.png"
+    },
+    {
+      "id": "me2pt5-191",
+      "name": "Light Ball",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "191",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Studio Bora Inc.",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-191/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-191/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-191.png"
+    },
+    {
+      "id": "me2pt5-192",
+      "name": "Lillie's Determination",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "192",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Atsushi Furusawa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-192/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-192/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-192.png"
+    },
+    {
+      "id": "me2pt5-193",
+      "name": "Mega Signal",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "193",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "inose yukie",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-193/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-193/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-193.png"
+    },
+    {
+      "id": "me2pt5-194",
+      "name": "Mystery Garden",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "194",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "AYUMI ODASHIMA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-194/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-194/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-194.png"
+    },
+    {
+      "id": "me2pt5-195",
+      "name": "N's PP Up",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "195",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-195/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-195/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-195.png"
+    },
+    {
+      "id": "me2pt5-196",
+      "name": "Night Stretcher",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "196",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-196/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-196/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-196.png"
+    },
+    {
+      "id": "me2pt5-197",
+      "name": "Nighttime Mine",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "197",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Takashi Yamaguchi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-197/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-197/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-197.png"
+    },
+    {
+      "id": "me2pt5-198",
+      "name": "Pok\u00e9 Pad",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "198",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Studio Bora Inc.",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-198/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-198/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-198.png"
+    },
+    {
+      "id": "me2pt5-199",
+      "name": "Premium Power Pro",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "199",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-199/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-199/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-199.png"
+    },
+    {
+      "id": "me2pt5-2",
+      "name": "Erika's Gloom",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "2",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "artist": "MARINA Chikazawa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-2/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-2/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-2.png"
+    },
+    {
+      "id": "me2pt5-20",
+      "name": "Charmander",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "20",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Orca",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-20/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-20/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-20.png"
+    },
+    {
+      "id": "me2pt5-200",
+      "name": "Surfer",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "200",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Hideki Ishikawa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-200/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-200/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-200.png"
+    },
+    {
+      "id": "me2pt5-201",
+      "name": "Team Rocket's Archer",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "201",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Hideki Ishikawa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-201/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-201/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-201.png"
+    },
+    {
+      "id": "me2pt5-202",
+      "name": "Team Rocket's Ariana",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "202",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "hncl",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-202/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-202/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-202.png"
+    },
+    {
+      "id": "me2pt5-203",
+      "name": "Team Rocket's Factory",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "203",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "imoniii",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-203/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-203/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-203.png"
+    },
+    {
+      "id": "me2pt5-204",
+      "name": "Team Rocket's Giovanni",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "204",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "DOM",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-204/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-204/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-204.png"
+    },
+    {
+      "id": "me2pt5-205",
+      "name": "Team Rocket's Great Ball",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "205",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-205/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-205/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-205.png"
+    },
+    {
+      "id": "me2pt5-206",
+      "name": "Team Rocket's Hypnotizer",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "206",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-206/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-206/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-206.png"
+    },
+    {
+      "id": "me2pt5-207",
+      "name": "Team Rocket's Petrel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "207",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "GOSSAN",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-207/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-207/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-207.png"
+    },
+    {
+      "id": "me2pt5-208",
+      "name": "Team Rocket's Proton",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "208",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Naoki Saito",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-208/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-208/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-208.png"
+    },
+    {
+      "id": "me2pt5-209",
+      "name": "Team Rocket's Transceiver",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "209",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "inose yukie",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-209/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-209/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-209.png"
+    },
+    {
+      "id": "me2pt5-21",
+      "name": "Charmeleon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "21",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Julie Hang",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-21/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-21/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-21.png"
+    },
+    {
+      "id": "me2pt5-210",
+      "name": "Team Rocket's Watchtower",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "210",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "AYUMI ODASHIMA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-210/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-210/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-210.png"
+    },
+    {
+      "id": "me2pt5-211",
+      "name": "Thick Scale",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "211",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-211/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-211/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-211.png"
+    },
+    {
+      "id": "me2pt5-212",
+      "name": "Tool Scrapper",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "212",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Studio Bora Inc.",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-212/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-212/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-212.png"
+    },
+    {
+      "id": "me2pt5-213",
+      "name": "Ultra Ball",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "213",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Ayaka Yoshida",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-213/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-213/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-213.png"
+    },
+    {
+      "id": "me2pt5-214",
+      "name": "Urbain",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "214",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Teeziro",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-214/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-214/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-214.png"
+    },
+    {
+      "id": "me2pt5-215",
+      "name": "Waitress",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "215",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Cona Nitanda",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-215/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-215/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-215.png"
+    },
+    {
+      "id": "me2pt5-216",
+      "name": "Prism Energy",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "216",
+      "rarity": "Uncommon",
+      "supertype": "Energy",
+      "subtypes": [
+        "Special"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-216/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-216/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-216.png"
+    },
+    {
+      "id": "me2pt5-217",
+      "name": "Team Rocket's Energy",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "217",
+      "rarity": "Uncommon",
+      "supertype": "Energy",
+      "subtypes": [
+        "Special"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-217/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-217/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-217.png"
+    },
+    {
+      "id": "me2pt5-218",
+      "name": "Erika's Tangela",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "218",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Grass"
+      ],
+      "artist": "buchi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-218/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-218/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-218.png"
+    },
+    {
+      "id": "me2pt5-219",
+      "name": "Beautifly",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "219",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "130",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Mori Yuu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-219/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-219/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-219.png"
+    },
+    {
+      "id": "me2pt5-22",
+      "name": "Mega Charizard Y ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "22",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "360",
+      "types": [
+        "Fire"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-22/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-22/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-22.png"
+    },
+    {
+      "id": "me2pt5-220",
+      "name": "Dustox",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "220",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Grass"
+      ],
+      "artist": "IKEDA Saki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-220/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-220/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-220.png"
+    },
+    {
+      "id": "me2pt5-221",
+      "name": "Budew",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "221",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "30",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Yoko Hishida",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-221/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-221/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-221.png"
+    },
+    {
+      "id": "me2pt5-222",
+      "name": "Ethan's Magcargo",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "222",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Hideki Ishikawa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-222/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-222/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-222.png"
+    },
+    {
+      "id": "me2pt5-223",
+      "name": "Numel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "223",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Yoshimi Miyoshi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-223/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-223/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-223.png"
+    },
+    {
+      "id": "me2pt5-224",
+      "name": "Salazzle",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "224",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Dsuke",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-224/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-224/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-224.png"
+    },
+    {
+      "id": "me2pt5-225",
+      "name": "Scorbunny",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "225",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Yuu Nishida",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-225/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-225/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-225.png"
+    },
+    {
+      "id": "me2pt5-226",
+      "name": "Psyduck",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "226",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "REND",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-226/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-226/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-226.png"
+    },
+    {
+      "id": "me2pt5-227",
+      "name": "Snorunt",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "227",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "Dsuke",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-227/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-227/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-227.png"
+    },
+    {
+      "id": "me2pt5-228",
+      "name": "Weavile",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "228",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "Uninori",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-228/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-228/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-228.png"
+    },
+    {
+      "id": "me2pt5-229",
+      "name": "Heliolisk",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "229",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Takeshi Nakamura",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-229/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-229/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-229.png"
+    },
+    {
+      "id": "me2pt5-23",
+      "name": "Ethan's Slugma",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "23",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Sanosuke Sakuma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-23/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-23/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-23.png"
+    },
+    {
+      "id": "me2pt5-230",
+      "name": "Vikavolt",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "230",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Tonji Matsuno",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-230/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-230/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-230.png"
+    },
+    {
+      "id": "me2pt5-231",
+      "name": "Iono's Wattrel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "231",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "mingo",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-231/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-231/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-231.png"
+    },
+    {
+      "id": "me2pt5-232",
+      "name": "Marill",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "232",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Rond",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-232/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-232/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-232.png"
+    },
+    {
+      "id": "me2pt5-233",
+      "name": "Misdreavus",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "233",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "mashu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-233/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-233/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-233.png"
+    },
+    {
+      "id": "me2pt5-234",
+      "name": "Banette",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "234",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "YASHIRO Nanaco",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-234/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-234/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-234.png"
+    },
+    {
+      "id": "me2pt5-235",
+      "name": "Togekiss",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "235",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "satoma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-235/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-235/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-235.png"
+    },
+    {
+      "id": "me2pt5-236",
+      "name": "Slurpuff",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "236",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Yoshimoto Yoshimon",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-236/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-236/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-236.png"
+    },
+    {
+      "id": "me2pt5-237",
+      "name": "Hop's Trevenant",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "237",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Tomowaka",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-237/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-237/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-237.png"
+    },
+    {
+      "id": "me2pt5-238",
+      "name": "Team Rocket's Mimikyu",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "238",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "GOSSAN",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-238/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-238/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-238.png"
+    },
+    {
+      "id": "me2pt5-239",
+      "name": "Team Rocket's Dugtrio",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "239",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Whisker",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-239/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-239/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-239.png"
+    },
+    {
+      "id": "me2pt5-24",
+      "name": "Ethan's Magcargo",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "24",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Fire"
+      ],
+      "artist": "kodama",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-24/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-24/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-24.png"
+    },
+    {
+      "id": "me2pt5-240",
+      "name": "Hitmontop",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "240",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "100",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "osare",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-240/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-240/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-240.png"
+    },
+    {
+      "id": "me2pt5-241",
+      "name": "Medicham",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "241",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "KEIICHIRO ITO",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-241/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-241/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-241.png"
+    },
+    {
+      "id": "me2pt5-242",
+      "name": "Carbink",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "242",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "sui",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-242/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-242/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-242.png"
+    },
+    {
+      "id": "me2pt5-243",
+      "name": "Mightyena",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "243",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Yano Keiji",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-243/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-243/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-243.png"
+    },
+    {
+      "id": "me2pt5-244",
+      "name": "Cynthia's Spiritomb",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "244",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "hncl",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-244/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-244/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-244.png"
+    },
+    {
+      "id": "me2pt5-245",
+      "name": "Galarian Obstagoon",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "245",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "170",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Krgc",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-245/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-245/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-245.png"
+    },
+    {
+      "id": "me2pt5-246",
+      "name": "Mawile",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "246",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "90",
+      "types": [
+        "Metal"
+      ],
+      "artist": "sowsow",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-246/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-246/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-246.png"
+    },
+    {
+      "id": "me2pt5-247",
+      "name": "Dreepy",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "247",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "Jerky",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-247/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-247/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-247.png"
+    },
+    {
+      "id": "me2pt5-248",
+      "name": "Drakloak",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "248",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "Jerky",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-248/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-248/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-248.png"
+    },
+    {
+      "id": "me2pt5-249",
+      "name": "Larry's Staraptor",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "249",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "kantaro",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-249/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-249/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-249.png"
+    },
+    {
+      "id": "me2pt5-25",
+      "name": "Entei",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "25",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "140",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Kazumasa Yasukuni",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-25/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-25/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-25.png"
+    },
+    {
+      "id": "me2pt5-250",
+      "name": "Fan Rotom",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "250",
+      "rarity": "Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "Yukihiro Tada",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-250/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-250/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-250.png"
+    },
+    {
+      "id": "me2pt5-251",
+      "name": "Sprigatito ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "251",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Grass"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-251/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-251/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-251.png"
+    },
+    {
+      "id": "me2pt5-252",
+      "name": "Stunfisk ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "252",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-252/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-252/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-252.png"
+    },
+    {
+      "id": "me2pt5-253",
+      "name": "Mega Audino ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "253",
+      "rarity": "Ultra Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Colorless"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-253/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-253/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-253.png"
+    },
+    {
+      "id": "me2pt5-254",
+      "name": "Anthea & Concordia",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "254",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Sanosuke Sakuma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-254/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-254/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-254.png"
+    },
+    {
+      "id": "me2pt5-255",
+      "name": "Black Belt's Training",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "255",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "GOSSAN",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-255/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-255/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-255.png"
+    },
+    {
+      "id": "me2pt5-256",
+      "name": "Boss's Orders",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "256",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "akagi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-256/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-256/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-256.png"
+    },
+    {
+      "id": "me2pt5-257",
+      "name": "Canari",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "257",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Naoki Saito",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-257/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-257/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-257.png"
+    },
+    {
+      "id": "me2pt5-258",
+      "name": "Cheren",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "258",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "REND",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-258/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-258/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-258.png"
+    },
+    {
+      "id": "me2pt5-259",
+      "name": "Counter Gain",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "259",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-259/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-259/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-259.png"
+    },
+    {
+      "id": "me2pt5-26",
+      "name": "Ethan's Ho-Oh ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "26",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Fire"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-26/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-26/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-26.png"
+    },
+    {
+      "id": "me2pt5-260",
+      "name": "Glass Trumpet",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "260",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-260/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-260/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-260.png"
+    },
+    {
+      "id": "me2pt5-261",
+      "name": "Jamming Tower",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "261",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "AYUMI ODASHIMA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-261/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-261/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-261.png"
+    },
+    {
+      "id": "me2pt5-262",
+      "name": "N's PP Up",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "262",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Toyste Beach",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-262/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-262/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-262.png"
+    },
+    {
+      "id": "me2pt5-263",
+      "name": "Team Rocket's Transceiver",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "263",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "inose yukie",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-263/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-263/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-263.png"
+    },
+    {
+      "id": "me2pt5-264",
+      "name": "Ultra Ball",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "264",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Studio Bora Inc.",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-264/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-264/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-264.png"
+    },
+    {
+      "id": "me2pt5-265",
+      "name": "Mega Froslass ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "265",
+      "rarity": "MEGA_ATTACK_RARE",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Water"
+      ],
+      "artist": "Saboteri",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-265/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-265/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-265.png"
+    },
+    {
+      "id": "me2pt5-266",
+      "name": "Mega Eelektross ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "266",
+      "rarity": "MEGA_ATTACK_RARE",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "350",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "DOM",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-266/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-266/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-266.png"
+    },
+    {
+      "id": "me2pt5-267",
+      "name": "Mega Diancie ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "267",
+      "rarity": "MEGA_ATTACK_RARE",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "DOM",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-267/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-267/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-267.png"
+    },
+    {
+      "id": "me2pt5-268",
+      "name": "Mega Hawlucha ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "268",
+      "rarity": "MEGA_ATTACK_RARE",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "250",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "Taiga Kasai",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-268/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-268/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-268.png"
+    },
+    {
+      "id": "me2pt5-269",
+      "name": "Mega Gengar ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "269",
+      "rarity": "MEGA_ATTACK_RARE",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "350",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Taiga Kasai",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-269/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-269/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-269.png"
+    },
+    {
+      "id": "me2pt5-27",
+      "name": "Numel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "27",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Ounishi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-27/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-27/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-27.png"
+    },
+    {
+      "id": "me2pt5-270",
+      "name": "Mega Scrafty ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "270",
+      "rarity": "MEGA_ATTACK_RARE",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "330",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Taiga Kasai",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-270/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-270/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-270.png"
+    },
+    {
+      "id": "me2pt5-271",
+      "name": "Mega Dragonite ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "271",
+      "rarity": "MEGA_ATTACK_RARE",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "370",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "DOM",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-271/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-271/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-271.png"
+    },
+    {
+      "id": "me2pt5-272",
+      "name": "Mega Meganium ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "272",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "360",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Tika Matsuno",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-272/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-272/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-272.png"
+    },
+    {
+      "id": "me2pt5-273",
+      "name": "Mega Emboar ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "273",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "380",
+      "types": [
+        "Fire"
+      ],
+      "artist": "nagimiso",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-273/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-273/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-273.png"
+    },
+    {
+      "id": "me2pt5-274",
+      "name": "Mega Feraligatr ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "274",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "370",
+      "types": [
+        "Water"
+      ],
+      "artist": "Souichirou Gunjima",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-274/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-274/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-274.png"
+    },
+    {
+      "id": "me2pt5-275",
+      "name": "Mega Froslass ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "275",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Water"
+      ],
+      "artist": "Teeziro",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-275/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-275/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-275.png"
+    },
+    {
+      "id": "me2pt5-276",
+      "name": "Pikachu ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "276",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "booota",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-276/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-276/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-276.png"
+    },
+    {
+      "id": "me2pt5-277",
+      "name": "Pikachu ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "277",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "James Turner",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-277/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-277/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-277.png"
+    },
+    {
+      "id": "me2pt5-278",
+      "name": "Mega Eelektross ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "278",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "350",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "akagi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-278/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-278/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-278.png"
+    },
+    {
+      "id": "me2pt5-279",
+      "name": "Iono's Bellibolt ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "279",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Akira Komayama",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-279/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-279/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-279.png"
+    },
+    {
+      "id": "me2pt5-28",
+      "name": "Camerupt",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "28",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Minahamu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-28/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-28/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-28.png"
+    },
+    {
+      "id": "me2pt5-280",
+      "name": "Lillie's Clefairy ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "280",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "190",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Naoki Saito",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-280/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-280/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-280.png"
+    },
+    {
+      "id": "me2pt5-281",
+      "name": "Team Rocket's Mewtwo ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "281",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Mitsuhiro Arita",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-281/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-281/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-281.png"
+    },
+    {
+      "id": "me2pt5-282",
+      "name": "Mega Diancie ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "282",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Narano",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-282/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-282/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-282.png"
+    },
+    {
+      "id": "me2pt5-283",
+      "name": "Mega Hawlucha ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "283",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "250",
+      "types": [
+        "Fighting"
+      ],
+      "artist": "AKIRA EGAWA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-283/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-283/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-283.png"
+    },
+    {
+      "id": "me2pt5-284",
+      "name": "Mega Gengar ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "284",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "350",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "danciao",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-284/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-284/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-284.png"
+    },
+    {
+      "id": "me2pt5-285",
+      "name": "Mega Scrafty ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "285",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "330",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "nagimiso",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-285/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-285/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-285.png"
+    },
+    {
+      "id": "me2pt5-286",
+      "name": "N's Zoroark ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "286",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Raita Kazama",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-286/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-286/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-286.png"
+    },
+    {
+      "id": "me2pt5-287",
+      "name": "Marnie's Grimmsnarl ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "287",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "320",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "Ligton",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-287/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-287/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-287.png"
+    },
+    {
+      "id": "me2pt5-288",
+      "name": "Fezandipiti ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "288",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "210",
+      "types": [
+        "Darkness"
+      ],
+      "artist": "SIE NANAHARA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-288/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-288/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-288.png"
+    },
+    {
+      "id": "me2pt5-289",
+      "name": "Steven's Metagross ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "289",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "340",
+      "types": [
+        "Metal"
+      ],
+      "artist": "chibi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-289/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-289/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-289.png"
+    },
+    {
+      "id": "me2pt5-29",
+      "name": "Tepig",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "29",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Uninori",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-29/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-29/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-29.png"
+    },
+    {
+      "id": "me2pt5-290",
+      "name": "Mega Dragonite ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "290",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "370",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "DOM",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-290/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-290/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-290.png"
+    },
+    {
+      "id": "me2pt5-291",
+      "name": "Canari",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "291",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "kantaro",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-291/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-291/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-291.png"
+    },
+    {
+      "id": "me2pt5-292",
+      "name": "Iris's Fighting Spirit",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "292",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "Kuroimori",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-292/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-292/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-292.png"
+    },
+    {
+      "id": "me2pt5-293",
+      "name": "Surfer",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "293",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "hp": "",
+      "types": [],
+      "artist": "OKUBO",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-293/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-293/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-293.png"
+    },
+    {
+      "id": "me2pt5-294",
+      "name": "Mega Charizard Y ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "294",
+      "rarity": "Mega Hyper Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "360",
+      "types": [
+        "Fire"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-294/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-294/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-294.png"
+    },
+    {
+      "id": "me2pt5-295",
+      "name": "Mega Dragonite ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "295",
+      "rarity": "Mega Hyper Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "370",
+      "types": [
+        "Dragon"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-295/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-295/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-295.png"
+    },
+    {
+      "id": "me2pt5-3",
+      "name": "Erika's Vileplume ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "3",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Grass"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-3/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-3/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-3.png"
+    },
+    {
+      "id": "me2pt5-30",
+      "name": "Pignite",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "30",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Aliya Chen",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-30/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-30/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-30.png"
+    },
+    {
+      "id": "me2pt5-31",
+      "name": "Mega Emboar ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "31",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "380",
+      "types": [
+        "Fire"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-31/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-31/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-31.png"
+    },
+    {
+      "id": "me2pt5-32",
+      "name": "N's Darumaka",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "32",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Gemi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-32/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-32/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-32.png"
+    },
+    {
+      "id": "me2pt5-33",
+      "name": "N's Darmanitan",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "33",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Fire"
+      ],
+      "artist": "nagimiso",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-33/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-33/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-33.png"
+    },
+    {
+      "id": "me2pt5-34",
+      "name": "Salandit",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "34",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Felicia Chen",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-34/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-34/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-34.png"
+    },
+    {
+      "id": "me2pt5-35",
+      "name": "Salazzle",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "35",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Taiga Kasai",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-35/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-35/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-35.png"
+    },
+    {
+      "id": "me2pt5-36",
+      "name": "Scorbunny",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "36",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "artist": "Cona Nitanda",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-36/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-36/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-36.png"
+    },
+    {
+      "id": "me2pt5-37",
+      "name": "Raboot",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "37",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Fire"
+      ],
+      "artist": "aspara",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-37/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-37/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-37.png"
+    },
+    {
+      "id": "me2pt5-38",
+      "name": "Cinderace ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "38",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "hp": "320",
+      "types": [
+        "Fire"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-38/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-38/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-38.png"
+    },
+    {
+      "id": "me2pt5-39",
+      "name": "Psyduck",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "39",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "Jiro Sasumo",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-39/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-39/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-39.png"
+    },
+    {
+      "id": "me2pt5-4",
+      "name": "Erika's Bellsprout",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "4",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Grass"
+      ],
+      "artist": "sui",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-4/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-4/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-4.png"
+    },
+    {
+      "id": "me2pt5-40",
+      "name": "Golduck",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "40",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Water"
+      ],
+      "artist": "Jiro Sasumo",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-40/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-40/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-40.png"
+    },
+    {
+      "id": "me2pt5-41",
+      "name": "Totodile",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "41",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Water"
+      ],
+      "artist": "REND",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-41/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-41/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-41.png"
+    },
+    {
+      "id": "me2pt5-42",
+      "name": "Croconaw",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "42",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "Felicia Chen",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-42/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-42/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-42.png"
+    },
+    {
+      "id": "me2pt5-43",
+      "name": "Mega Feraligatr ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "43",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "370",
+      "types": [
+        "Water"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-43/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-43/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-43.png"
+    },
+    {
+      "id": "me2pt5-44",
+      "name": "Sneasel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "44",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "Krgc",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-44/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-44/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-44.png"
+    },
+    {
+      "id": "me2pt5-45",
+      "name": "Weavile",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "45",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "aspara",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-45/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-45/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-45.png"
+    },
+    {
+      "id": "me2pt5-46",
+      "name": "Snorunt",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "46",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "artist": "Wintr Wandr",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-46/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-46/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-46.png"
+    },
+    {
+      "id": "me2pt5-47",
+      "name": "Mega Froslass ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "47",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "310",
+      "types": [
+        "Water"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-47/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-47/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-47.png"
+    },
+    {
+      "id": "me2pt5-48",
+      "name": "Regice ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "48",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "artist": "akagi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-48/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-48/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-48.png"
+    },
+    {
+      "id": "me2pt5-49",
+      "name": "N's Vanillite",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "49",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "artist": "yuu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-49/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-49/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-49.png"
+    },
+    {
+      "id": "me2pt5-5",
+      "name": "Erika's Weepinbell",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "5",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Grass"
+      ],
+      "artist": "LINNE",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-5/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-5/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-5.png"
+    },
+    {
+      "id": "me2pt5-50",
+      "name": "N's Vanillish",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "50",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Water"
+      ],
+      "artist": "kirisAki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-50/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-50/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-50.png"
+    },
+    {
+      "id": "me2pt5-51",
+      "name": "N's Vanilluxe",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "51",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Water"
+      ],
+      "artist": "imoniii",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-51/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-51/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-51.png"
+    },
+    {
+      "id": "me2pt5-52",
+      "name": "Snom",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "52",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "artist": "Izucch",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-52/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-52/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-52.png"
+    },
+    {
+      "id": "me2pt5-53",
+      "name": "Frosmoth",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "53",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Water"
+      ],
+      "artist": "cochi8i",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-53/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-53/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-53.png"
+    },
+    {
+      "id": "me2pt5-54",
+      "name": "Glastrier",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "54",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "130",
+      "types": [
+        "Water"
+      ],
+      "artist": "mashu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-54/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-54/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-54.png"
+    },
+    {
+      "id": "me2pt5-55",
+      "name": "Pikachu",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "55",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "kamonabe",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-55/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-55/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-55.png"
+    },
+    {
+      "id": "me2pt5-56",
+      "name": "Raichu",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "56",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "130",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Iori Suzuki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-56/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-56/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-56.png"
+    },
+    {
+      "id": "me2pt5-57",
+      "name": "Pikachu ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "57",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-57/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-57/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-57.png"
+    },
+    {
+      "id": "me2pt5-58",
+      "name": "Voltorb ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "58",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "170",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-58/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-58/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-58.png"
+    },
+    {
+      "id": "me2pt5-59",
+      "name": "Tynamo",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "59",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "40",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Jerky",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-59/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-59/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-59.png"
+    },
+    {
+      "id": "me2pt5-6",
+      "name": "Erika's Victreebel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "6",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "150",
+      "types": [
+        "Grass"
+      ],
+      "artist": "takashi shiraishi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-6/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-6/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-6.png"
+    },
+    {
+      "id": "me2pt5-60",
+      "name": "Eelektrik",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "60",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Jerky",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-60/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-60/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-60.png"
+    },
+    {
+      "id": "me2pt5-61",
+      "name": "Mega Eelektross ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "61",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "350",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "takuyoa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-61/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-61/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-61.png"
+    },
+    {
+      "id": "me2pt5-62",
+      "name": "Stunfisk",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "62",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Tetsu Kayama",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-62/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-62/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-62.png"
+    },
+    {
+      "id": "me2pt5-63",
+      "name": "Helioptile",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "63",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Tika Matsuno",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-63/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-63/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-63.png"
+    },
+    {
+      "id": "me2pt5-64",
+      "name": "Heliolisk",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "64",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "svlt",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-64/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-64/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-64.png"
+    },
+    {
+      "id": "me2pt5-65",
+      "name": "Charjabug",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "65",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Misa Tsutsui",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-65/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-65/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-65.png"
+    },
+    {
+      "id": "me2pt5-66",
+      "name": "Vikavolt",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "66",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "160",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Shiburingaru",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-66/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-66/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-66.png"
+    },
+    {
+      "id": "me2pt5-67",
+      "name": "Tapu Koko",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "67",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Anesaki Dynamic",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-67/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-67/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-67.png"
+    },
+    {
+      "id": "me2pt5-68",
+      "name": "Hop's Pincurchin ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "68",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "200",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-68/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-68/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-68.png"
+    },
+    {
+      "id": "me2pt5-69",
+      "name": "Iono's Tadbulb",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "69",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "kurumitsu",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-69/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-69/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-69.png"
+    },
+    {
+      "id": "me2pt5-7",
+      "name": "Erika's Tangela",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "7",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "80",
+      "types": [
+        "Grass"
+      ],
+      "artist": "GIDORA",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-7/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-7/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-7.png"
+    },
+    {
+      "id": "me2pt5-70",
+      "name": "Iono's Bellibolt ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "70",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-70/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-70/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-70.png"
+    },
+    {
+      "id": "me2pt5-71",
+      "name": "Iono's Wattrel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "71",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "Akira Komayama",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-71/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-71/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-71.png"
+    },
+    {
+      "id": "me2pt5-72",
+      "name": "Iono's Kilowattrel",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "72",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "chibi",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-72/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-72/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-72.png"
+    },
+    {
+      "id": "me2pt5-73",
+      "name": "Miraidon ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "73",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "Tera",
+        "ex"
+      ],
+      "hp": "220",
+      "types": [
+        "Lightning"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-73/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-73/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-73.png"
+    },
+    {
+      "id": "me2pt5-74",
+      "name": "Clefairy",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "74",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "satoma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-74/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-74/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-74.png"
+    },
+    {
+      "id": "me2pt5-75",
+      "name": "Clefable",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "75",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "satoma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-75/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-75/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-75.png"
+    },
+    {
+      "id": "me2pt5-76",
+      "name": "Lillie's Clefairy ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "76",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "190",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-76/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-76/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-76.png"
+    },
+    {
+      "id": "me2pt5-77",
+      "name": "Team Rocket's Exeggcute",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "77",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Gapao",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-77/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-77/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-77.png"
+    },
+    {
+      "id": "me2pt5-78",
+      "name": "Team Rocket's Exeggutor",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "78",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Ryuta Fuse",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-78/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-78/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-78.png"
+    },
+    {
+      "id": "me2pt5-79",
+      "name": "Team Rocket's Mewtwo ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "79",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "hp": "280",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "aky CG Works",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-79/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-79/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-79.png"
+    },
+    {
+      "id": "me2pt5-8",
+      "name": "Chikorita",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "8",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Kariya",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-8/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-8/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-8.png"
+    },
+    {
+      "id": "me2pt5-80",
+      "name": "Togepi",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "80",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "50",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Yoko Hishida",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-80/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-80/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-80.png"
+    },
+    {
+      "id": "me2pt5-81",
+      "name": "Togetic",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "81",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Teeziro",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-81/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-81/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-81.png"
+    },
+    {
+      "id": "me2pt5-82",
+      "name": "Togekiss",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "82",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "hp": "140",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Narano",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-82/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-82/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-82.png"
+    },
+    {
+      "id": "me2pt5-83",
+      "name": "Marill",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "83",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Yoshimoto Yoshimon",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-83/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-83/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-83.png"
+    },
+    {
+      "id": "me2pt5-84",
+      "name": "Azumarill ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "84",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "hp": "270",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "5ban Graphics",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-84/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-84/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-84.png"
+    },
+    {
+      "id": "me2pt5-85",
+      "name": "Misdreavus",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "85",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Kazuhisa Uragami",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-85/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-85/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-85.png"
+    },
+    {
+      "id": "me2pt5-86",
+      "name": "Mismagius",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "86",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "110",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "nisimono",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-86/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-86/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-86.png"
+    },
+    {
+      "id": "me2pt5-87",
+      "name": "Ralts",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "87",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Terada Tera",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-87/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-87/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-87.png"
+    },
+    {
+      "id": "me2pt5-88",
+      "name": "Kirlia",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "88",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "satoma",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-88/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-88/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-88.png"
+    },
+    {
+      "id": "me2pt5-89",
+      "name": "Mega Gardevoir ex",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "89",
+      "rarity": "Double Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 2",
+        "MEGA",
+        "ex"
+      ],
+      "hp": "360",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "takuyoa",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-89/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-89/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-89.png"
+    },
+    {
+      "id": "me2pt5-9",
+      "name": "Bayleef",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "9",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "100",
+      "types": [
+        "Grass"
+      ],
+      "artist": "Tomomi Ozaki",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-9/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-9/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-9.png"
+    },
+    {
+      "id": "me2pt5-90",
+      "name": "Shuppet",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "90",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "miki kudo",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-90/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-90/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-90.png"
+    },
+    {
+      "id": "me2pt5-91",
+      "name": "Banette",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "91",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "90",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Anesaki Dynamic",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-91/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-91/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-91.png"
+    },
+    {
+      "id": "me2pt5-92",
+      "name": "Rotom",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "92",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "mingo",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-92/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-92/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-92.png"
+    },
+    {
+      "id": "me2pt5-93",
+      "name": "Swirlix",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "93",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Saya Tsuruta",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-93/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-93/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-93.png"
+    },
+    {
+      "id": "me2pt5-94",
+      "name": "Slurpuff",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "94",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Natsumi Yoshida",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-94/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-94/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-94.png"
+    },
+    {
+      "id": "me2pt5-95",
+      "name": "Hop's Phantump",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "95",
+      "rarity": "Common",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "70",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "tono",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-95/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-95/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-95.png"
+    },
+    {
+      "id": "me2pt5-96",
+      "name": "Hop's Trevenant",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "96",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "hp": "140",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "matazo",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-96/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-96/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-96.png"
+    },
+    {
+      "id": "me2pt5-97",
+      "name": "Team Rocket's Mimikyu",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "97",
+      "rarity": "Uncommon",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "60",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "DOM",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-97/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-97/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-97.png"
+    },
+    {
+      "id": "me2pt5-98",
+      "name": "Spectrier",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "98",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "120",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "Taiga Kasai",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-98/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-98/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-98.png"
+    },
+    {
+      "id": "me2pt5-99",
+      "name": "Munkidori",
+      "set_id": "me2pt5",
+      "set_name": "Ascended Heroes",
+      "number": "99",
+      "rarity": "Rare",
+      "supertype": "Pok\u00e9mon",
+      "subtypes": [
+        "Basic"
+      ],
+      "hp": "110",
+      "types": [
+        "Psychic"
+      ],
+      "artist": "kodama",
+      "image_url": "https://images.scrydex.com/pokemon/me2pt5-99/large",
+      "fallback_image_url": "https://images.scrydex.com/pokemon/me2pt5-99/small",
+      "source": "pokemon-tcg-data",
+      "image_path": "data/images/me2pt5/me2pt5-99.png"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Debug & mismatch captures
+data/errors/
+data/debug_crop.jpg
+
+# Large FP32 ONNX export (82.6 MB; regenerated via `python main.py export-onnx`)
+data/models/dinov2_vits14.onnx
+data/models/*.onnx.data
+
+# Reference card artwork cache (381.3 MB / 547 files; regenerated via `python main.py download`)
+# Comment out the next line only if you intentionally want all reference PNGs in git.
+data/images/
+
+# Raw personal camera test photos (98.5 MB / 10 files)
+pokemoncardsinperson/
+
+# Note: Slim serving & benchmark artifacts remain tracked:
+# - data/models/dinov2_vits14.int8.onnx (21.9 MB)
+# - data/catalog.json, data/sets/, data/embeddings/ (FAISS indexes & metadata)
+# - data/eval/ (37-sample benchmark manifest, crops & results.json)
+# - web/samples/
+
+# OS / IDE / Logs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp

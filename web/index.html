@@ -1,0 +1,1572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Card Scanner — jakobunderwood.dev</title>
+  <style>
+    :root {
+      --bg: #101218;
+      --surface: #151821;
+      --surface-alt: #1b1f2a;
+      --text: #f1f2f6;
+      --muted: #b2b9c9;
+      --border: #383e4b;
+      --accent: #a7bcff;
+      --accent-ink: #101218;
+      --font: "Segoe UI", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 1rem;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: min(1260px, 90%);
+      margin: 0 auto;
+      padding: 1.5rem 0 3rem;
+    }
+
+    /* Header */
+    .site-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+
+    .backlink {
+      display: inline-block;
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .backlink:hover {
+      color: var(--accent);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .health-pill {
+      font-size: 0.85rem;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 0.35rem 0.7rem;
+      border-radius: 4px;
+    }
+
+    .health-pill strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Main Grid */
+    .scanner-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: 1.25rem;
+      align-items: start;
+      margin-bottom: 1.5rem;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem 1.1rem;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Buttons & Controls */
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+
+    button, .btn-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      font-family: var(--font);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.45rem 0.85rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    button:hover:not(:disabled), .btn-label:hover {
+      border-color: var(--accent);
+    }
+
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      filter: brightness(1.06);
+    }
+
+    .btn-sm {
+      font-size: 0.82rem;
+      padding: 0.25rem 0.55rem;
+    }
+
+    .samples-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .samples-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-right: 0.15rem;
+    }
+
+    .btn-sample {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.26rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    .btn-sample:hover:not(:disabled) {
+      background: var(--surface-alt);
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    input[type="file"] {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Camera Stage & Truthful 5:7 Guide */
+    .camera-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #0b0d12;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .camera-stage.drag-over {
+      border-color: var(--accent);
+    }
+
+    #camera-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #camera-video.mirrored {
+      transform: scaleX(-1);
+    }
+
+    #upload-preview {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: none;
+    }
+
+    .stage-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.25rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      pointer-events: none;
+    }
+
+    .guide-box {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      border: 2px solid var(--border);
+      border-radius: 4px;
+      pointer-events: none;
+      display: none;
+    }
+
+    .guide-box.active {
+      display: block;
+      border-color: var(--muted);
+    }
+
+    .guide-box.locked {
+      border-color: var(--accent);
+    }
+
+    .guide-corner {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: var(--accent);
+      border-style: solid;
+      border-width: 0;
+    }
+
+    .guide-corner.tl { top: -2px; left: -2px; border-top-width: 3px; border-left-width: 3px; }
+    .guide-corner.tr { top: -2px; right: -2px; border-top-width: 3px; border-right-width: 3px; }
+    .guide-corner.bl { bottom: -2px; left: -2px; border-bottom-width: 3px; border-left-width: 3px; }
+    .guide-corner.br { bottom: -2px; right: -2px; border-bottom-width: 3px; border-right-width: 3px; }
+
+    .guide-caption {
+      position: absolute;
+      bottom: -1.55rem;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: 0.75rem;
+      color: var(--text);
+      background: rgba(16, 18, 24, 0.85);
+      padding: 0.05rem 0.45rem;
+      border-radius: 3px;
+      border: 1px solid var(--border);
+    }
+
+    .options-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 0.8rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .options-bar label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      cursor: pointer;
+    }
+
+    .options-bar input[type="checkbox"] {
+      accent-color: var(--accent);
+      width: 15px;
+      height: 15px;
+    }
+
+    .stage-status {
+      margin-top: 0.6rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      min-height: 1.35rem;
+    }
+
+    .dev-eval-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.7rem;
+      padding-top: 0.7rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .dev-eval-bar[hidden] {
+      display: none;
+    }
+
+    .dev-eval-bar input[type="text"],
+    .dev-eval-bar select {
+      font-family: var(--font);
+      font-size: 0.84rem;
+      color: var(--text);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.3rem 0.5rem;
+    }
+
+    /* Result Panel */
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      background: var(--surface-alt);
+    }
+
+    .badge.locked {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .badge.best {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--surface-alt);
+    }
+
+    .result-hero {
+      display: grid;
+      grid-template-columns: 165px minmax(0, 1fr);
+      gap: 1rem;
+      align-items: start;
+      margin-bottom: 1rem;
+    }
+
+    .ref-frame {
+      width: 165px;
+      aspect-ratio: 5 / 7;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: #0b0d12;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-align: center;
+      padding: 0.5rem;
+    }
+
+    .ref-frame.locked {
+      border-color: var(--accent);
+    }
+
+    .ref-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-title {
+      margin: 0 0 0.25rem;
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    .card-subtitle {
+      margin: 0 0 0.65rem;
+      color: var(--accent);
+      font-size: 0.92rem;
+    }
+
+    .meta-list {
+      margin: 0 0 0.9rem;
+      padding: 0;
+      list-style: none;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .meta-list li + li {
+      margin-top: 0.2rem;
+    }
+
+    .meta-list strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .timing-bar {
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 0.45rem 0.65rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      margin-bottom: 0.9rem;
+    }
+
+    .candidates-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .cand-item {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      border-radius: 4px;
+      padding: 0.5rem 0.65rem;
+    }
+
+    .cand-item.top-locked {
+      border-color: var(--accent);
+    }
+
+    .cand-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .cand-name {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .cand-score {
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .cand-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .score-track {
+      width: 100%;
+      height: 5px;
+      background: var(--bg);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .score-fill {
+      height: 100%;
+      background: var(--accent);
+      opacity: 0.85;
+    }
+
+    /* Collection Panel */
+    .collection-summary {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .collection-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .collection-empty {
+      color: var(--muted);
+      font-size: 0.92rem;
+      padding: 0.75rem 0;
+    }
+
+    .collection-table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.5rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .col-thumb {
+      width: 36px;
+      aspect-ratio: 5 / 7;
+      border-radius: 3px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+      display: block;
+      background: var(--bg);
+    }
+
+    .qty-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .qty-val {
+      min-width: 1.5rem;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+    }
+
+    .mono-id {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 700px) {
+      .scanner-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .camera-stage {
+        aspect-ratio: 3 / 4;
+      }
+
+      .result-hero {
+        grid-template-columns: 120px minmax(0, 1fr);
+      }
+
+      .ref-frame {
+        width: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div>
+        <a class="backlink" href="https://jakobunderwood.dev" rel="noopener">&larr; jakobunderwood.dev</a>
+        <h1>Pokémon Card Scanner</h1>
+      </div>
+      <div class="health-pill" id="health-pill">Connecting to scanner&hellip;</div>
+    </header>
+
+    <main class="scanner-grid">
+      <!-- Left / Top: Camera & Upload -->
+      <section class="panel" aria-label="Camera and image upload">
+        <div class="panel-header">
+          <h2>Scanner Input</h2>
+          <span class="badge" id="camera-state-badge">Camera off</span>
+        </div>
+
+        <div class="controls-row">
+          <button type="button" class="btn-primary" id="btn-start-camera">Start camera</button>
+          <button type="button" id="btn-stop-camera" disabled>Stop camera</button>
+          <button type="button" id="btn-scan-now" disabled>Scan frame</button>
+          <label class="btn-label" for="file-input" tabindex="0">Upload photo</label>
+          <input id="file-input" type="file" accept="image/*" />
+        </div>
+
+        <div class="samples-row" id="samples-row" aria-label="Try sample cards">
+          <span class="samples-label">Try sample:</span>
+          <button type="button" class="btn-sample" data-sample="/samples/kecleon_sv8_clean.jpg" data-filename="kecleon_sv8_clean.jpg">
+            Kecleon (Surging Sparks)
+          </button>
+          <button type="button" class="btn-sample" data-sample="/samples/erikas_tangela_me2pt5_clean.jpg" data-filename="erikas_tangela_me2pt5_clean.jpg">
+            Erika's Tangela (Ascended Heroes)
+          </button>
+          <button type="button" class="btn-sample" data-sample="/samples/mega_froslass_me2pt5_glare.jpg" data-filename="mega_froslass_me2pt5_glare.jpg">
+            Mega Froslass ex (Glare)
+          </button>
+        </div>
+
+        <div class="camera-stage" id="camera-stage">
+          <video id="camera-video" autoplay playsinline muted></video>
+          <img id="upload-preview" alt="Uploaded card preview" />
+          <div class="guide-box" id="guide-box" aria-hidden="true">
+            <span class="guide-corner tl"></span>
+            <span class="guide-corner tr"></span>
+            <span class="guide-corner bl"></span>
+            <span class="guide-corner br"></span>
+            <span class="guide-caption">5:7 card guide</span>
+          </div>
+          <div class="stage-placeholder" id="stage-placeholder">
+            Click <strong>Start camera</strong> to scan live, or <strong>Upload photo</strong> / drop an image here.
+          </div>
+        </div>
+
+        <div class="options-bar">
+          <label><input type="checkbox" id="opt-autoscan" checked /> Auto-scan (400 ms)</label>
+          <label><input type="checkbox" id="opt-clahe" checked /> CLAHE glare filter</label>
+          <label title="Runs during live webcam scanning only when checked; single-photo uploads always check OCR on close matches"><input type="checkbox" id="opt-ocr" /> Corner OCR (live scans)</label>
+          <label><input type="checkbox" id="opt-inner" checked /> Inner-crop blend</label>
+          <label><input type="checkbox" id="opt-mirror" /> Mirror preview</label>
+        </div>
+        <div class="stage-status" id="stage-status" role="status" aria-live="polite">
+          Camera inactive. Upload a photo anytime or click Start camera.
+        </div>
+
+        <div class="dev-eval-bar" id="dev-eval-bar" hidden>
+          <span>Eval sample:</span>
+          <input type="text" id="eval-card-id" placeholder="card_id (blank = negative)" size="18" aria-label="Ground truth card ID for evaluation sample" />
+          <select id="eval-condition" aria-label="Condition tag">
+            <option value="clean">clean</option>
+            <option value="glare">glare</option>
+            <option value="tilted">tilted</option>
+            <option value="empty">empty</option>
+            <option value="unindexed">unindexed</option>
+          </select>
+          <button type="button" class="btn-sm" id="btn-eval-use-top" title="Fill with current Top-1 card ID">Use match ID</button>
+          <button type="button" class="btn-sm" id="btn-eval-save">Save eval sample</button>
+        </div>
+      </section>
+
+      <!-- Right / Middle: Match Result -->
+      <section class="panel" aria-label="Identification result">
+        <div class="panel-header">
+          <h2>Match Result</h2>
+          <span class="badge" id="match-badge">Ready</span>
+        </div>
+
+        <div class="result-hero">
+          <div class="ref-frame" id="ref-frame">
+            <span id="ref-placeholder">No match yet</span>
+            <img id="ref-image" alt="Matched reference card" style="display:none;" />
+          </div>
+          <div>
+            <h3 class="card-title" id="result-name">Waiting for card</h3>
+            <p class="card-subtitle" id="result-set">Center a card in the 5:7 guide or upload a photo.</p>
+            <ul class="meta-list" id="result-meta"></ul>
+            <button type="button" class="btn-primary" id="btn-add-collection" disabled>
+              Add to collection
+            </button>
+          </div>
+        </div>
+
+        <div class="timing-bar" id="timing-bar">
+          Server inference: — &middot; Browser round-trip: — &middot; Score: cosine similarity
+        </div>
+
+        <div class="candidates-list" id="candidates-list"></div>
+      </section>
+    </main>
+
+    <!-- Bottom: Browser-local Collection -->
+    <section class="panel" aria-label="Browser-local card collection">
+      <div class="panel-header">
+        <div>
+          <h2>Saved Collection</h2>
+          <div class="collection-summary" id="collection-summary">0 cards &middot; 0 unique printings (saved locally in this browser)</div>
+        </div>
+        <div class="collection-actions">
+          <button type="button" id="btn-export-csv" disabled>Export CSV</button>
+          <button type="button" id="btn-clear-collection" disabled>Clear</button>
+        </div>
+      </div>
+      <div id="collection-body"></div>
+    </section>
+  </div>
+
+  <canvas id="capture-canvas" width="250" height="350" style="display:none;"></canvas>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const TARGET_W = 250;
+      const TARGET_H = 350;
+      const CARD_ASPECT = 5 / 7;
+      const SCAN_INTERVAL_MS = 400;
+      const STORAGE_KEY = "pokevision_collection_v1";
+
+      // DOM elements
+      const healthPill = document.getElementById("health-pill");
+      const cameraStateBadge = document.getElementById("camera-state-badge");
+      const btnStartCamera = document.getElementById("btn-start-camera");
+      const btnStopCamera = document.getElementById("btn-stop-camera");
+      const btnScanNow = document.getElementById("btn-scan-now");
+      const fileInput = document.getElementById("file-input");
+      const cameraStage = document.getElementById("camera-stage");
+      const videoEl = document.getElementById("camera-video");
+      const uploadPreview = document.getElementById("upload-preview");
+      const guideBox = document.getElementById("guide-box");
+      const stagePlaceholder = document.getElementById("stage-placeholder");
+      const stageStatus = document.getElementById("stage-status");
+
+      const optAutoscan = document.getElementById("opt-autoscan");
+      const optClahe = document.getElementById("opt-clahe");
+      const optOcr = document.getElementById("opt-ocr");
+      const optInner = document.getElementById("opt-inner");
+      const optMirror = document.getElementById("opt-mirror");
+
+      const matchBadge = document.getElementById("match-badge");
+      const refFrame = document.getElementById("ref-frame");
+      const refPlaceholder = document.getElementById("ref-placeholder");
+      const refImage = document.getElementById("ref-image");
+      const resultName = document.getElementById("result-name");
+      const resultSet = document.getElementById("result-set");
+      const resultMeta = document.getElementById("result-meta");
+      const btnAddCollection = document.getElementById("btn-add-collection");
+      const timingBar = document.getElementById("timing-bar");
+      const candidatesList = document.getElementById("candidates-list");
+
+      const collectionSummary = document.getElementById("collection-summary");
+      const collectionBody = document.getElementById("collection-body");
+      const btnExportCsv = document.getElementById("btn-export-csv");
+      const btnClearCollection = document.getElementById("btn-clear-collection");
+      const devEvalBar = document.getElementById("dev-eval-bar");
+      const evalCardIdInput = document.getElementById("eval-card-id");
+      const evalConditionSelect = document.getElementById("eval-condition");
+      const btnEvalUseTop = document.getElementById("btn-eval-use-top");
+      const btnEvalSave = document.getElementById("btn-eval-save");
+      const captureCanvas = document.getElementById("capture-canvas");
+      const captureCtx = captureCanvas.getContext("2d");
+
+      // Session & scan state
+      let activeStream = null;
+      let scanSessionId = 0;
+      let scanTimerId = null;
+      let activeAbort = null;
+      let inFlight = false;
+      let lastRequestStartMs = 0;
+      let currentTopCandidate = null;
+      let lastUploadedBlob = null;
+      let voteCandidateId = null;
+      let voteStreak = 0;
+      let uploadPreviewUrl = null;
+
+      /**
+       * Truthfully map a visible guide box inside a <video> element back to
+       * native (videoWidth, videoHeight) coordinates, accounting for display
+       * scaling, object-fit cover/contain cropping or letterboxing, and preview mirroring.
+       */
+      function computeGuideCropRect(params) {
+        const {
+          dispW,
+          dispH,
+          vidW,
+          vidH,
+          guideX,
+          guideY,
+          guideW,
+          guideH,
+          objectFit = "cover",
+          mirrored = false,
+        } = params;
+
+        if (dispW <= 0 || dispH <= 0 || vidW <= 0 || vidH <= 0) {
+          return { sx: 0, sy: 0, sw: vidW, sh: vidH };
+        }
+
+        const scale = objectFit === "contain"
+          ? Math.min(dispW / vidW, dispH / vidH)
+          : Math.max(dispW / vidW, dispH / vidH);
+
+        const renderedW = vidW * scale;
+        const renderedH = vidH * scale;
+        const offsetX = (dispW - renderedW) / 2;
+        const offsetY = (dispH - renderedH) / 2;
+
+        const gx = mirrored ? (dispW - (guideX + guideW)) : guideX;
+        const gy = guideY;
+
+        let sx = (gx - offsetX) / scale;
+        let sy = (gy - offsetY) / scale;
+        let sw = guideW / scale;
+        let sh = guideH / scale;
+
+        // Clamp safely inside native video stream bounds
+        if (sx < 0) {
+          sw += sx;
+          sx = 0;
+        }
+        if (sy < 0) {
+          sh += sy;
+          sy = 0;
+        }
+        if (sx + sw > vidW) {
+          sw = vidW - sx;
+        }
+        if (sy + sh > vidH) {
+          sh = vidH - sy;
+        }
+
+        return {
+          sx: Math.max(0, sx),
+          sy: Math.max(0, sy),
+          sw: Math.max(1, sw),
+          sh: Math.max(1, sh),
+        };
+      }
+
+      function layoutGuideBox() {
+        const stageRect = cameraStage.getBoundingClientRect();
+        if (stageRect.width <= 0 || stageRect.height <= 0) return;
+
+        let maxW = stageRect.width * 0.82;
+        let maxH = stageRect.height * 0.78;
+
+        // When object-fit is contain and video dimensions exist, bound within rendered video area
+        const vidW = videoEl.videoWidth || 0;
+        const vidH = videoEl.videoHeight || 0;
+        const objFit = getComputedStyle(videoEl).objectFit || "cover";
+        if (vidW > 0 && vidH > 0 && objFit === "contain") {
+          const scale = Math.min(stageRect.width / vidW, stageRect.height / vidH);
+          maxW = Math.min(maxW, vidW * scale * 0.85);
+          maxH = Math.min(maxH, vidH * scale * 0.82);
+        }
+
+        let gh = maxH;
+        let gw = gh * CARD_ASPECT;
+        if (gw > maxW) {
+          gw = maxW;
+          gh = gw / CARD_ASPECT;
+        }
+
+        guideBox.style.width = `${Math.round(gw)}px`;
+        guideBox.style.height = `${Math.round(gh)}px`;
+      }
+
+      async function fetchHealth() {
+        try {
+          const res = await fetch("/health");
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = await res.json();
+          const ocrNote = data.ocr_available ? "OCR ready" : "OCR unavailable";
+          healthPill.innerHTML = `<strong>${escapeHtml(data.model)}</strong> &middot; ${escapeHtml(data.backend)} &middot; ${data.indexed_cards} cards &middot; ${ocrNote}`;
+          devEvalBar.hidden = !data.dev_eval_enabled;
+        } catch (err) {
+          healthPill.textContent = "Backend unavailable";
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str ?? "")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;")
+          .replaceAll("'", "&#39;");
+      }
+
+      function clearPendingTimer() {
+        if (scanTimerId !== null) {
+          clearTimeout(scanTimerId);
+          scanTimerId = null;
+        }
+      }
+
+      function abortInFlight() {
+        if (activeAbort) {
+          activeAbort.abort();
+          activeAbort = null;
+        }
+        inFlight = false;
+      }
+
+      function stopCamera() {
+        scanSessionId += 1;
+        clearPendingTimer();
+        abortInFlight();
+        voteCandidateId = null;
+        voteStreak = 0;
+
+        if (activeStream) {
+          for (const track of activeStream.getTracks()) {
+            track.stop();
+          }
+          activeStream = null;
+        }
+        videoEl.srcObject = null;
+        videoEl.style.display = "none";
+        guideBox.classList.remove("active", "locked");
+        if (!uploadPreview.src || uploadPreview.style.display === "none") {
+          stagePlaceholder.style.display = "flex";
+        }
+        cameraStateBadge.textContent = "Camera off";
+        cameraStateBadge.className = "badge";
+        btnStartCamera.disabled = false;
+        btnStopCamera.disabled = true;
+        btnScanNow.disabled = true;
+        stageStatus.textContent = "Camera stopped. All tracks released. You can upload a photo anytime.";
+      }
+
+      async function startCamera() {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          stageStatus.textContent = "Camera API unavailable in this browser/context (use localhost or HTTPS, or upload a photo).";
+          return;
+        }
+
+        stopCamera();
+        const mySession = ++scanSessionId;
+        stageStatus.textContent = "Requesting camera access…";
+        btnStartCamera.disabled = true;
+
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({
+            video: {
+              facingMode: { ideal: "environment" },
+              width: { ideal: 1280 },
+              height: { ideal: 720 },
+            },
+            audio: false,
+          });
+
+          if (mySession !== scanSessionId) {
+            for (const track of stream.getTracks()) track.stop();
+            return;
+          }
+
+          activeStream = stream;
+          videoEl.srcObject = stream;
+          videoEl.style.display = "block";
+          uploadPreview.style.display = "none";
+          stagePlaceholder.style.display = "none";
+          await videoEl.play();
+
+          layoutGuideBox();
+          guideBox.classList.add("active");
+          cameraStateBadge.textContent = "Live";
+          cameraStateBadge.className = "badge best";
+          btnStopCamera.disabled = false;
+          btnScanNow.disabled = false;
+          stageStatus.textContent = "Align a card inside the 5:7 guide box.";
+
+          if (optAutoscan.checked) {
+            scheduleNextScan(0, mySession);
+          }
+        } catch (err) {
+          if (mySession !== scanSessionId) return;
+          btnStartCamera.disabled = false;
+          btnStopCamera.disabled = true;
+          btnScanNow.disabled = true;
+          cameraStateBadge.textContent = "Permission denied";
+          cameraStateBadge.className = "badge";
+          stageStatus.textContent = `Camera unavailable (${err.message || err.name}). Use Upload photo instead.`;
+        }
+      }
+
+      function scheduleNextScan(delayMs, sessionId) {
+        clearPendingTimer();
+        if (sessionId !== scanSessionId || !activeStream || !optAutoscan.checked) return;
+        scanTimerId = setTimeout(() => {
+          scanTimerId = null;
+          if (sessionId !== scanSessionId || !activeStream || !optAutoscan.checked) return;
+          if (!inFlight) {
+            captureAndIdentify(sessionId);
+          }
+        }, Math.max(0, delayMs));
+      }
+
+      async function captureGuideBlob() {
+        const vidW = videoEl.videoWidth;
+        const vidH = videoEl.videoHeight;
+        if (!activeStream || !vidW || !vidH) return null;
+
+        layoutGuideBox();
+        const videoRect = videoEl.getBoundingClientRect();
+        const guideRect = guideBox.getBoundingClientRect();
+        const objectFit = getComputedStyle(videoEl).objectFit || "cover";
+
+        const crop = computeGuideCropRect({
+          dispW: videoRect.width,
+          dispH: videoRect.height,
+          vidW,
+          vidH,
+          guideX: guideRect.left - videoRect.left,
+          guideY: guideRect.top - videoRect.top,
+          guideW: guideRect.width,
+          guideH: guideRect.height,
+          objectFit,
+          mirrored: optMirror.checked,
+        });
+
+        captureCtx.clearRect(0, 0, TARGET_W, TARGET_H);
+        captureCtx.drawImage(
+          videoEl,
+          crop.sx,
+          crop.sy,
+          crop.sw,
+          crop.sh,
+          0,
+          0,
+          TARGET_W,
+          TARGET_H
+        );
+
+        return new Promise((resolve) =>
+          captureCanvas.toBlob(resolve, "image/jpeg", 0.92)
+        );
+      }
+
+      async function captureAndIdentify(sessionId) {
+        if (!activeStream || inFlight || sessionId !== scanSessionId) return;
+        const vidW = videoEl.videoWidth;
+        const vidH = videoEl.videoHeight;
+        if (!vidW || !vidH) {
+          scheduleNextScan(200, sessionId);
+          return;
+        }
+
+        const blob = await captureGuideBlob();
+        if (!blob || sessionId !== scanSessionId || !activeStream) return;
+
+        await sendIdentifyRequest(blob, "guide_crop.jpg", sessionId, true);
+      }
+
+      async function saveEvalSample() {
+        let blob = null;
+        if (activeStream) {
+          blob = await captureGuideBlob();
+        } else if (lastUploadedBlob) {
+          blob = lastUploadedBlob;
+        }
+        if (!blob) {
+          stageStatus.textContent = "Start camera or upload a photo before saving an eval sample.";
+          return;
+        }
+
+        const form = new FormData();
+        form.append("file", blob, "eval_crop.jpg");
+        form.append("card_id", evalCardIdInput.value.trim());
+        form.append("condition", evalConditionSelect.value);
+
+        try {
+          const res = await fetch("/dev/eval-capture", { method: "POST", body: form });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const payload = await res.json();
+          const entry = payload.entry || {};
+          stageStatus.textContent = `Saved eval sample (${entry.card_id || "negative"}, ${entry.condition}) -> ${entry.image_path}`;
+        } catch (err) {
+          stageStatus.textContent = `Eval capture failed: ${err.message || err}`;
+        }
+      }
+
+      async function sendIdentifyRequest(imageBlob, filename, sessionId, isCameraLoop) {
+        if (inFlight && isCameraLoop) return;
+        if (!isCameraLoop) {
+          abortInFlight();
+        }
+
+        inFlight = true;
+        lastRequestStartMs = performance.now();
+        const controller = new AbortController();
+        activeAbort = controller;
+
+        const form = new FormData();
+        const useOcrForRequest = isCameraLoop ? optOcr.checked : true;
+        form.append("file", imageBlob, filename);
+        form.append("use_clahe", optClahe.checked ? "true" : "false");
+        form.append("use_ocr", useOcrForRequest ? "true" : "false");
+        form.append("use_inner_crop", optInner.checked ? "true" : "false");
+        form.append("top_k", "3");
+
+        try {
+          const res = await fetch("/identify", {
+            method: "POST",
+            body: form,
+            signal: controller.signal,
+          });
+          const roundTripMs = Math.round(performance.now() - lastRequestStartMs);
+
+          // Ignore late responses after Stop camera or session switch
+          if (sessionId !== scanSessionId) return;
+          if (isCameraLoop && !activeStream) return;
+
+          if (!res.ok) {
+            const detail = await res.text();
+            throw new Error(`HTTP ${res.status}: ${detail}`);
+          }
+
+          const payload = await res.json();
+          if (sessionId !== scanSessionId) return;
+          if (isCameraLoop && !activeStream) return;
+
+          renderIdentifyResult(payload, roundTripMs, isCameraLoop);
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+          if (sessionId !== scanSessionId) return;
+          stageStatus.textContent = `Identify error: ${err.message || err}`;
+        } finally {
+          if (activeAbort === controller) {
+            activeAbort = null;
+          }
+          inFlight = false;
+          if (isCameraLoop && sessionId === scanSessionId && activeStream && optAutoscan.checked) {
+            const elapsed = performance.now() - lastRequestStartMs;
+            const nextDelay = Math.max(0, SCAN_INTERVAL_MS - elapsed);
+            scheduleNextScan(nextDelay, sessionId);
+          }
+        }
+      }
+
+      function renderIdentifyResult(data, roundTripMs, isCameraLoop) {
+        const candidates = data.candidates || [];
+        const top1 = candidates[0] || null;
+
+        // Multi-frame voting confirmation during live camera loop
+        let displayStatus = data.status;
+        let displayLabel = data.status_label;
+        if (isCameraLoop) {
+          if (data.status === "LOCKED" && top1) {
+            voteCandidateId = top1.id;
+            voteStreak = 2;
+          } else if (data.status === "BEST_MATCH" && top1) {
+            if (voteCandidateId === top1.id) {
+              voteStreak += 1;
+            } else {
+              voteCandidateId = top1.id;
+              voteStreak = 1;
+            }
+            if (voteStreak >= 2) {
+              displayStatus = "LOCKED";
+              displayLabel = "Confirmed (2 frames)";
+            }
+          } else {
+            voteCandidateId = null;
+            voteStreak = 0;
+          }
+        }
+
+        const isLocked = displayStatus === "LOCKED";
+        const isBest = displayStatus === "BEST_MATCH";
+
+        guideBox.classList.toggle("locked", isLocked);
+        refFrame.classList.toggle("locked", isLocked);
+
+        if (isLocked) {
+          matchBadge.textContent = "Locked";
+          matchBadge.className = "badge locked";
+        } else if (isBest) {
+          matchBadge.textContent = "Best match";
+          matchBadge.className = "badge best";
+        } else {
+          matchBadge.textContent = "Scanning";
+          matchBadge.className = "badge";
+        }
+
+        const ocrNote = data.ocr_matched
+          ? ` · OCR matched (${(data.ocr_numbers || []).join(", ")})`
+          : (data.ocr_triggered ? " · OCR checked" : "");
+        timingBar.textContent =
+          `Server inference: ${data.inference_ms.toFixed(1)} ms · Browser round-trip: ${roundTripMs} ms · Margin: ${data.margin >= 0 ? "+" : ""}${data.margin.toFixed(3)} (cosine similarity)${ocrNote}`;
+
+        if (top1 && (isLocked || isBest)) {
+          currentTopCandidate = top1;
+          btnAddCollection.disabled = false;
+          resultName.textContent = top1.name;
+          resultSet.textContent = `${top1.set_name} (${top1.set_id}) #${top1.number}`;
+
+          const details = [
+            ["Card ID", top1.id],
+            ["Rarity", top1.rarity || "N/A"],
+            ["Type / HP", [top1.supertype, ...(top1.types || []), top1.hp ? `HP ${top1.hp}` : ""].filter(Boolean).join(" · ") || "N/A"],
+            ["Artist", top1.artist || "Unknown"],
+            ["Status", displayLabel],
+          ];
+          resultMeta.innerHTML = details
+            .map(([k, v]) => `<li><strong>${escapeHtml(k)}:</strong> ${escapeHtml(v)}</li>`)
+            .join("");
+
+          if (top1.image_url) {
+            refImage.src = top1.image_url;
+            refImage.alt = `${top1.name} (${top1.set_name} #${top1.number})`;
+            refImage.style.display = "block";
+            refPlaceholder.style.display = "none";
+          } else {
+            refImage.style.display = "none";
+            refPlaceholder.style.display = "block";
+            refPlaceholder.textContent = "No reference image";
+          }
+        } else {
+          currentTopCandidate = null;
+          btnAddCollection.disabled = true;
+          resultName.textContent = "No confident card lock";
+          resultSet.textContent = displayLabel || "Center a card inside the 5:7 guide or upload a clearer photo.";
+          resultMeta.innerHTML = "";
+          refImage.style.display = "none";
+          refPlaceholder.style.display = "block";
+          refPlaceholder.textContent = "Scanning…";
+        }
+
+        candidatesList.innerHTML = candidates
+          .map((c, idx) => {
+            const pctWidth = Math.max(2, Math.min(100, Math.round(c.score * 100)));
+            const ocrTag = c.ocr_matched ? " · OCR boost" : "";
+            const cls = idx === 0 && isLocked ? "cand-item top-locked" : "cand-item";
+            return `
+              <div class="${cls}">
+                <div class="cand-row">
+                  <span class="cand-name">#${c.rank} ${escapeHtml(c.name)}</span>
+                  <span class="cand-score">${c.score.toFixed(4)}</span>
+                </div>
+                <div class="cand-meta">${escapeHtml(c.set_name)} (${escapeHtml(c.set_id)}) #${escapeHtml(c.number)} · ${escapeHtml(c.rarity || "—")}${escapeHtml(ocrTag)}</div>
+                <div class="score-track"><div class="score-fill" style="width:${pctWidth}%"></div></div>
+              </div>
+            `;
+          })
+          .join("");
+      }
+
+      async function handleUploadedFile(file) {
+        if (!file) return;
+        stopCamera();
+        const mySession = ++scanSessionId;
+        lastUploadedBlob = file;
+
+        if (uploadPreviewUrl) {
+          URL.revokeObjectURL(uploadPreviewUrl);
+        }
+        uploadPreviewUrl = URL.createObjectURL(file);
+        uploadPreview.src = uploadPreviewUrl;
+        uploadPreview.style.display = "block";
+        stagePlaceholder.style.display = "none";
+        stageStatus.textContent = `Identifying uploaded photo: ${file.name}…`;
+
+        await sendIdentifyRequest(file, file.name, mySession, false);
+        if (mySession === scanSessionId) {
+          stageStatus.textContent = `Analyzed uploaded photo: ${file.name}`;
+        }
+      }
+
+      async function handleSampleCard(sampleUrl, filename, triggerBtn) {
+        if (!sampleUrl) return;
+        const buttons = document.querySelectorAll(".btn-sample");
+        buttons.forEach((b) => { b.disabled = true; });
+        stageStatus.textContent = `Loading sample: ${filename}…`;
+        try {
+          const res = await fetch(sampleUrl);
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+          }
+          const blob = await res.blob();
+          const file = new File([blob], filename, { type: blob.type || "image/jpeg" });
+          await handleUploadedFile(file);
+        } catch (err) {
+          stageStatus.textContent = `Failed to load sample ${filename}: ${err.message || err}`;
+        } finally {
+          buttons.forEach((b) => { b.disabled = false; });
+        }
+      }
+
+      // Browser-local collection (localStorage keyed by stable card ID)
+      function loadCollection() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return {};
+          const parsed = JSON.parse(raw);
+          return parsed && typeof parsed === "object" ? parsed : {};
+        } catch {
+          return {};
+        }
+      }
+
+      function saveCollection(col) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(col));
+      }
+
+      function addCardToCollection(card) {
+        if (!card || !card.id) return;
+        const col = loadCollection();
+        const id = String(card.id);
+        if (col[id]) {
+          col[id].qty += 1;
+        } else {
+          col[id] = {
+            id,
+            name: card.name || "Unknown",
+            set_id: card.set_id || "",
+            set_name: card.set_name || "",
+            number: card.number || "",
+            rarity: card.rarity || "",
+            image_url: card.image_url || "",
+            qty: 1,
+            added_at: new Date().toISOString(),
+          };
+        }
+        saveCollection(col);
+        renderCollection();
+      }
+
+      function adjustCardQty(id, delta) {
+        const col = loadCollection();
+        if (!col[id]) return;
+        col[id].qty += delta;
+        if (col[id].qty <= 0) {
+          delete col[id];
+        }
+        saveCollection(col);
+        renderCollection();
+      }
+
+      function removeCard(id) {
+        const col = loadCollection();
+        delete col[id];
+        saveCollection(col);
+        renderCollection();
+      }
+
+      function clearCollection() {
+        localStorage.removeItem(STORAGE_KEY);
+        renderCollection();
+      }
+
+      function csvCell(val) {
+        const s = String(val ?? "");
+        if (/[",\n\r]/.test(s)) {
+          return `"${s.replaceAll('"', '""')}"`;
+        }
+        return s;
+      }
+
+      function exportCollectionCsv() {
+        const col = loadCollection();
+        const items = Object.values(col);
+        if (!items.length) return;
+        const header = ["id", "name", "set_id", "set_name", "number", "rarity", "quantity", "added_at"];
+        const lines = [header.join(",")];
+        for (const item of items) {
+          lines.push([
+            item.id,
+            item.name,
+            item.set_id,
+            item.set_name,
+            item.number,
+            item.rarity,
+            item.qty,
+            item.added_at,
+          ].map(csvCell).join(","));
+        }
+        const blob = new Blob([lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `pokemon-collection-${new Date().toISOString().slice(0, 10)}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      function renderCollection() {
+        const col = loadCollection();
+        const items = Object.values(col).sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
+        const totalQty = items.reduce((sum, x) => sum + (x.qty || 0), 0);
+
+        collectionSummary.textContent = `${totalQty} card${totalQty === 1 ? "" : "s"} · ${items.length} unique printing${items.length === 1 ? "" : "s"} (saved locally in this browser)`;
+        btnExportCsv.disabled = items.length === 0;
+        btnClearCollection.disabled = items.length === 0;
+
+        if (!items.length) {
+          collectionBody.innerHTML = `<div class="collection-empty">No cards saved yet. Scan or upload a card, then click <strong>Add to collection</strong>.</div>`;
+          return;
+        }
+
+        const rows = items.map((item) => `
+          <tr data-card-id="${escapeHtml(item.id)}">
+            <td>${item.image_url ? `<img class="col-thumb" src="${escapeHtml(item.image_url)}" alt="${escapeHtml(item.name)}" />` : ""}</td>
+            <td><strong>${escapeHtml(item.name)}</strong><div class="mono-id">${escapeHtml(item.id)}</div></td>
+            <td>${escapeHtml(item.set_name)} (${escapeHtml(item.set_id)}) #${escapeHtml(item.number)}</td>
+            <td>${escapeHtml(item.rarity || "—")}</td>
+            <td>
+              <div class="qty-controls">
+                <button type="button" class="btn-sm" data-action="dec" data-id="${escapeHtml(item.id)}" aria-label="Decrease quantity of ${escapeHtml(item.name)}">−</button>
+                <span class="qty-val">${item.qty}</span>
+                <button type="button" class="btn-sm" data-action="inc" data-id="${escapeHtml(item.id)}" aria-label="Increase quantity of ${escapeHtml(item.name)}">+</button>
+              </div>
+            </td>
+            <td><button type="button" class="btn-sm" data-action="remove" data-id="${escapeHtml(item.id)}">Remove</button></td>
+          </tr>
+        `).join("");
+
+        collectionBody.innerHTML = `
+          <div class="collection-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th></th>
+                  <th>Card</th>
+                  <th>Set / #</th>
+                  <th>Rarity</th>
+                  <th>Qty</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      // Event listeners
+      btnStartCamera.addEventListener("click", startCamera);
+      btnStopCamera.addEventListener("click", stopCamera);
+      btnScanNow.addEventListener("click", () => {
+        if (activeStream && !inFlight) {
+          captureAndIdentify(scanSessionId);
+        }
+      });
+
+      optAutoscan.addEventListener("change", () => {
+        if (optAutoscan.checked && activeStream && !inFlight) {
+          scheduleNextScan(0, scanSessionId);
+        } else if (!optAutoscan.checked) {
+          clearPendingTimer();
+        }
+      });
+
+      optMirror.addEventListener("change", () => {
+        videoEl.classList.toggle("mirrored", optMirror.checked);
+      });
+
+      fileInput.addEventListener("change", (ev) => {
+        const f = ev.target.files && ev.target.files[0];
+        if (f) handleUploadedFile(f);
+        fileInput.value = "";
+      });
+
+      const samplesRow = document.getElementById("samples-row");
+      if (samplesRow) {
+        samplesRow.addEventListener("click", (ev) => {
+          const btn = ev.target.closest("button[data-sample]");
+          if (!btn || btn.disabled) return;
+          const url = btn.getAttribute("data-sample");
+          const filename = btn.getAttribute("data-filename") || "sample_card.jpg";
+          handleSampleCard(url, filename, btn);
+        });
+      }
+
+      cameraStage.addEventListener("dragover", (ev) => {
+        ev.preventDefault();
+        cameraStage.classList.add("drag-over");
+      });
+      cameraStage.addEventListener("dragleave", () => {
+        cameraStage.classList.remove("drag-over");
+      });
+      cameraStage.addEventListener("drop", (ev) => {
+        ev.preventDefault();
+        cameraStage.classList.remove("drag-over");
+        const f = ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0];
+        if (f) handleUploadedFile(f);
+      });
+
+      btnAddCollection.addEventListener("click", () => {
+        if (currentTopCandidate) {
+          addCardToCollection(currentTopCandidate);
+        }
+      });
+
+      collectionBody.addEventListener("click", (ev) => {
+        const btn = ev.target.closest("button[data-action]");
+        if (!btn) return;
+        const id = btn.getAttribute("data-id");
+        const action = btn.getAttribute("data-action");
+        if (action === "inc") adjustCardQty(id, 1);
+        else if (action === "dec") adjustCardQty(id, -1);
+        else if (action === "remove") removeCard(id);
+      });
+
+      btnExportCsv.addEventListener("click", exportCollectionCsv);
+      btnClearCollection.addEventListener("click", clearCollection);
+      btnEvalUseTop.addEventListener("click", () => {
+        if (currentTopCandidate && currentTopCandidate.id) {
+          evalCardIdInput.value = currentTopCandidate.id;
+        }
+      });
+      btnEvalSave.addEventListener("click", saveEvalSample);
+
+      window.addEventListener("resize", layoutGuideBox);
+      videoEl.addEventListener("loadedmetadata", layoutGuideBox);
+      window.addEventListener("beforeunload", stopCamera);
+
+      // Expose helper purely for deterministic testing
+      window.__POKEVISION__ = { computeGuideCropRect };
+
+      // Init (no camera request on load)
+      fetchHealth();
+      renderCollection();
+    })();
+  </script>
+</body>
+</html>

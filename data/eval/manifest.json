@@ -1,0 +1,187 @@
+[
+  {
+    "image_path": "data/eval/images/20261202_125517_047_sv8-211.jpg",
+    "card_id": "sv8-211",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125531_119_sv8-206.jpg",
+    "card_id": "sv8-206",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125550_266_sv8-205.jpg",
+    "card_id": "sv8-205",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125610_653_me2pt5-226.jpg",
+    "card_id": "me2pt5-226",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125627_288_sv8-236.jpg",
+    "card_id": "sv8-236",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125650_535_sv8-213.jpg",
+    "card_id": "sv8-213",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125701_178_me2pt5-84.jpg",
+    "card_id": "me2pt5-84",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125710_281_me2pt5-57.jpg",
+    "card_id": "me2pt5-57",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125718_248_me2pt5-218.jpg",
+    "card_id": "me2pt5-218",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125726_765_me2pt5-47.jpg",
+    "card_id": "me2pt5-47",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125735_704_me2pt5-237.jpg",
+    "card_id": "me2pt5-237",
+    "condition": "clean"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125807_854_me2pt5-237.jpg",
+    "card_id": "me2pt5-237",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125856_340_me2pt5-47.jpg",
+    "card_id": "me2pt5-47",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125907_797_me2pt5-218.jpg",
+    "card_id": "me2pt5-218",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_125933_058_me2pt5-57.jpg",
+    "card_id": "me2pt5-57",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130001_944_me2pt5-84.jpg",
+    "card_id": "me2pt5-84",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130013_328_sv8-213.jpg",
+    "card_id": "sv8-213",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130033_429_sv8-236.jpg",
+    "card_id": "sv8-236",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130046_346_me2pt5-226.jpg",
+    "card_id": "me2pt5-226",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130108_850_sv8-205.jpg",
+    "card_id": "sv8-205",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130121_900_sv8-206.jpg",
+    "card_id": "sv8-206",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130136_042_sv8-211.jpg",
+    "card_id": "sv8-211",
+    "condition": "glare"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130242_803_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130256_014_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130307_643_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130316_582_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130355_656_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130430_526_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130502_864_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130511_743_negative.jpg",
+    "card_id": null,
+    "condition": "unindexed"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130528_179_negative.jpg",
+    "card_id": null,
+    "condition": "empty"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130531_042_negative.jpg",
+    "card_id": null,
+    "condition": "empty"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130537_095_negative.jpg",
+    "card_id": null,
+    "condition": "empty"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130542_285_negative.jpg",
+    "card_id": null,
+    "condition": "empty"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130544_822_negative.jpg",
+    "card_id": null,
+    "condition": "empty"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130552_581_negative.jpg",
+    "card_id": null,
+    "condition": "empty"
+  },
+  {
+    "image_path": "data/eval/images/20261202_130600_036_negative.jpg",
+    "card_id": null,
+    "condition": "empty"
+  }
+]
